@@ -1,6 +1,7 @@
 /// @file main.cpp
 /// @brief VAXP Gallery entry point with root BlocProvider<GalleryCubit>.
 
+#include "core/i18n.hpp"
 #include "enki/app/app.hpp"
 #include "enki/rendering/color.hpp"
 #include "enki/state/bloc_provider.hpp"
@@ -19,8 +20,10 @@ int main(int argc, char* argv[]) {
         }
     }
 
+    vgallery::i18n::initialize();
+
     enki::AppConfig config;
-    config.title       = "Gallery";
+    config.title       = vgallery::i18n::tr("Gallery");
     config.app_id      = "org.vaxp.gallery";
     config.width       = 1140;
     config.height      = 760;

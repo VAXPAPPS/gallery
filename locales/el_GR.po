@@ -1,0 +1,199 @@
+# VAXP Gallery — Greek Translation (el_GR)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Συλλογή"
+
+msgid "Grid"
+msgstr "Πλέγμα"
+
+msgid "Add Folder"
+msgstr "Προσθήκη φακέλου"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ΑΛΜΠΟΥΜ"
+
+msgid "All Photos"
+msgstr "Όλες οι φωτογραφίες"
+
+msgid "Favorites"
+msgstr "Αγαπημένα"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Σάρωση βιβλιοθήκης φωτογραφιών..."
+
+msgid "Importing photos..."
+msgstr "Εισαγωγή φωτογραφιών..."
+
+msgid "{count} photos ready"
+msgstr "{count} φωτογραφίες έτοιμες"
+
+msgid "Photo removed"
+msgstr "Η φωτογραφία αφαιρέθηκε"
+
+msgid "Loading full-resolution image..."
+msgstr "Φόρτωση εικόνας πλήρους ανάλυσης..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Πληκτρολογήστε για φιλτράρισμα κατά όνομα ή φάκελο..."
+
+msgid "{count} items"
+msgstr "{count} στοιχεία"
+
+msgid "Scanning Photo Library..."
+msgstr "Σάρωση βιβλιοθήκης φωτογραφιών..."
+
+msgid "No Photos Found"
+msgstr "Δεν βρέθηκαν φωτογραφίες"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Κάντε κλικ στο «Προσθήκη φακέλου» παραπάνω για περιήγηση σε εικόνες από οποιονδήποτε κατάλογο."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Σμίκρυνση"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Επαναφορά εστίασης και περιστροφής (0)"
+
+msgid "Zoom In"
+msgstr "Μεγέθυνση"
+
+msgid "Rotate 90° (R)"
+msgstr "Περιστροφή 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Οριζόντια αναστροφή"
+
+msgid "Toggle Favorite (F)"
+msgstr "Εναλλαγή αγαπημένου (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Παρουσίαση διαφανειών (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Λεπτομέρειες φωτογραφίας (I)"
+
+msgid "Delete Photo"
+msgstr "Διαγραφή φωτογραφίας"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Αναζήτηση φωτογραφιών (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Μικρότερες μικρογραφίες"
+
+msgid "Larger Thumbnails"
+msgstr "Μεγαλύτερες μικρογραφίες"
+
+msgid "Start Slideshow (F5)"
+msgstr "Έναρξη παρουσίασης (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Επανασάρωση βιβλιοθήκης (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Εισαγωγή φακέλου φωτογραφιών (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Οριστική διαγραφή αυτής της φωτογραφίας;"
+
+msgid "Delete"
+msgstr "Διαγραφή"
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "ΛΕΠΤΟΜΕΡΕΙΕΣ ΦΩΤΟΓΡΑΦΙΑΣ"
+
+msgid "Unknown"
+msgstr "Άγνωστο"
+
+msgid "Title"
+msgstr "Τίτλος"
+
+msgid "Dimensions"
+msgstr "Διαστάσεις"
+
+msgid "Format"
+msgstr "Μορφή"
+
+msgid "Size"
+msgstr "Μέγεθος"
+
+msgid "Modified"
+msgstr "Τροποποιήθηκε"
+
+msgid "Album"
+msgstr "Άλμπουμ"
+
+msgid "Path"
+msgstr "Διαδρομή"
+
+# File Dialogs
+msgid "Images"
+msgstr "Εικόνες"
+
+msgid "All Files"
+msgstr "Όλα τα αρχεία"
+
+msgid "Add Photo Folder"
+msgstr "Προσθήκη φακέλου φωτογραφιών"
+
+msgid "Open Photos"
+msgstr "Άνοιγμα φωτογραφιών"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Αρχείο"
+
+msgid "_Open Photos..."
+msgstr "Ά_νοιγμα φωτογραφιών..."
+
+msgid "Add _Folder..."
+msgstr "Προσθήκη _φακέλου..."
+
+msgid "_Refresh Library"
+msgstr "Α_νανέωση βιβλιοθήκης"
+
+msgid "_Quit"
+msgstr "Έ_ξοδος"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Προβολή"
+
+msgid "Show _Sidebar"
+msgstr "Εμφάνιση _πλευρικής στήλης"
+
+msgid "_Slideshow"
+msgstr "Πα_ρουσίαση διαφανειών"
+
+msgid "Photo _Info"
+msgstr "_Πληροφορίες φωτογραφίας"
+
+msgid "Theme: System"
+msgstr "Θέμα: Σύστημα"
+
+msgid "Theme: Light"
+msgstr "Θέμα: Φωτεινό"
+
+msgid "Theme: Dark"
+msgstr "Θέμα: Σκοτεινό"
+
+msgid "Theme: Live"
+msgstr "Θέμα: Ζωντανό"

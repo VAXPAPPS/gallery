@@ -1,0 +1,199 @@
+# VAXP Gallery — Russian Translation (ru_RU)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Галерея"
+
+msgid "Grid"
+msgstr "Сетка"
+
+msgid "Add Folder"
+msgstr "Добавить папку"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "АЛЬБОМЫ"
+
+msgid "All Photos"
+msgstr "Все фото"
+
+msgid "Favorites"
+msgstr "Избранное"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Сканирование библиотеки..."
+
+msgid "Importing photos..."
+msgstr "Импорт фотографий..."
+
+msgid "{count} photos ready"
+msgstr "Готово фото: {count}"
+
+msgid "Photo removed"
+msgstr "Фотография удалена"
+
+msgid "Loading full-resolution image..."
+msgstr "Загрузка изображения в полном разрешении..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Введите текст для фильтрации по имени или папке..."
+
+msgid "{count} items"
+msgstr "Элементов: {count}"
+
+msgid "Scanning Photo Library..."
+msgstr "Сканирование библиотеки..."
+
+msgid "No Photos Found"
+msgstr "Фотографии не найдены"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Нажмите «Добавить папку» выше, чтобы выбрать изображения из любого каталога."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Уменьшить"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Сбросить масштаб и поворот (0)"
+
+msgid "Zoom In"
+msgstr "Увеличить"
+
+msgid "Rotate 90° (R)"
+msgstr "Повернуть на 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Отразить по горизонтали"
+
+msgid "Toggle Favorite (F)"
+msgstr "В избранное / убрать (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Слайд-шоу (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Сведения о фото (I)"
+
+msgid "Delete Photo"
+msgstr "Удалить фото"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Поиск фото (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Уменьшить миниатюры"
+
+msgid "Larger Thumbnails"
+msgstr "Увеличить миниатюры"
+
+msgid "Start Slideshow (F5)"
+msgstr "Запустить слайд-шоу (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Пересканировать библиотеку (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Импортировать папку с фото (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Удалить эту фотографию навсегда?"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "СВЕДЕНИЯ О ФОТО"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Title"
+msgstr "Название"
+
+msgid "Dimensions"
+msgstr "Размеры"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "Size"
+msgstr "Размер"
+
+msgid "Modified"
+msgstr "Изменён"
+
+msgid "Album"
+msgstr "Альбом"
+
+msgid "Path"
+msgstr "Путь"
+
+# File Dialogs
+msgid "Images"
+msgstr "Изображения"
+
+msgid "All Files"
+msgstr "Все файлы"
+
+msgid "Add Photo Folder"
+msgstr "Добавить папку с фото"
+
+msgid "Open Photos"
+msgstr "Открыть фотографии"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Файл"
+
+msgid "_Open Photos..."
+msgstr "_Открыть фотографии..."
+
+msgid "Add _Folder..."
+msgstr "Добавить _папку..."
+
+msgid "_Refresh Library"
+msgstr "О_бновить библиотеку"
+
+msgid "_Quit"
+msgstr "_Выход"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Вид"
+
+msgid "Show _Sidebar"
+msgstr "Показать _боковую панель"
+
+msgid "_Slideshow"
+msgstr "_Слайд-шоу"
+
+msgid "Photo _Info"
+msgstr "_Сведения о фото"
+
+msgid "Theme: System"
+msgstr "Тема: Системная"
+
+msgid "Theme: Light"
+msgstr "Тема: Светлая"
+
+msgid "Theme: Dark"
+msgstr "Тема: Тёмная"
+
+msgid "Theme: Live"
+msgstr "Тема: Живая"

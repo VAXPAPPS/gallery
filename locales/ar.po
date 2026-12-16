@@ -1,0 +1,200 @@
+# VAXP Gallery — Arabic Translation (ar)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "المعرض"
+
+msgid "Grid"
+msgstr "الشبكة"
+
+msgid "Add Folder"
+msgstr "إضافة مجلد"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "الألبومات"
+
+msgid "All Photos"
+msgstr "كل الصور"
+
+msgid "Favorites"
+msgstr "المفضلة"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "جارٍ فحص مكتبة الصور..."
+
+msgid "Importing photos..."
+msgstr "جارٍ استيراد الصور..."
+
+msgid "{count} photos ready"
+msgstr "{count} صورة جاهزة"
+
+msgid "Photo removed"
+msgstr "تمت إزالة الصورة"
+
+msgid "Loading full-resolution image..."
+msgstr "جارٍ تحميل الصورة بالدقة الكاملة..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "اكتب لتصفية الصور حسب الاسم أو المجلد..."
+
+msgid "{count} items"
+msgstr "{count} عنصر"
+
+msgid "Scanning Photo Library..."
+msgstr "جارٍ فحص مكتبة الصور..."
+
+msgid "No Photos Found"
+msgstr "لم يتم العثور على صور"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "انقر على إضافة مجلد أعلاه لاستعراض الصور من أي دليل."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "تصغير"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "إعادة ضبط التكبير والتدوير (0)"
+
+msgid "Zoom In"
+msgstr "تكبير"
+
+msgid "Rotate 90° (R)"
+msgstr "تدوير 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "قلب أفقي"
+
+msgid "Toggle Favorite (F)"
+msgstr "تبديل المفضلة (F)"
+
+msgid "Slideshow (Space)"
+msgstr "عرض الشرائح (Space)"
+
+msgid "Photo Details (I)"
+msgstr "تفاصيل الصورة (I)"
+
+msgid "Delete Photo"
+msgstr "حذف الصورة"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "البحث عن صور (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "مصغرات أصغر"
+
+msgid "Larger Thumbnails"
+msgstr "مصغرات أكبر"
+
+msgid "Start Slideshow (F5)"
+msgstr "بدء عرض الشرائح (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "إعادة فحص المكتبة (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "استيراد مجلد صور (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "هل تريد حذف هذه الصورة نهائياً؟"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "تفاصيل الصورة"
+
+msgid "Unknown"
+msgstr "غير معروف"
+
+msgid "Title"
+msgstr "العنوان"
+
+msgid "Dimensions"
+msgstr "الأبعاد"
+
+msgid "Format"
+msgstr "الصيغة"
+
+msgid "Size"
+msgstr "الحجم"
+
+msgid "Modified"
+msgstr "تاريخ التعديل"
+
+msgid "Album"
+msgstr "الألبوم"
+
+msgid "Path"
+msgstr "المسار"
+
+# File Dialogs
+msgid "Images"
+msgstr "الصور"
+
+msgid "All Files"
+msgstr "كل الملفات"
+
+msgid "Add Photo Folder"
+msgstr "إضافة مجلد صور"
+
+msgid "Open Photos"
+msgstr "فتح صور"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_ملف"
+
+msgid "_Open Photos..."
+msgstr "_فتح صور..."
+
+msgid "Add _Folder..."
+msgstr "إضافة _مجلد..."
+
+msgid "_Refresh Library"
+msgstr "_تحديث المكتبة"
+
+msgid "_Quit"
+msgstr "_إنهاء"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_عرض"
+
+msgid "Show _Sidebar"
+msgstr "إظهار _الشريط الجانبي"
+
+msgid "_Slideshow"
+msgstr "_عرض الشرائح"
+
+msgid "Photo _Info"
+msgstr "_معلومات الصورة"
+
+msgid "Theme: System"
+msgstr "السمة: النظام"
+
+msgid "Theme: Light"
+msgstr "السمة: فاتح"
+
+msgid "Theme: Dark"
+msgstr "السمة: داكن"
+
+msgid "Theme: Live"
+msgstr "السمة: حيّ"
+

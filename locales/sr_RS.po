@@ -1,0 +1,199 @@
+# VAXP Gallery — Serbian Translation (sr_RS)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: sr_RS\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Галерија"
+
+msgid "Grid"
+msgstr "Мрежа"
+
+msgid "Add Folder"
+msgstr "Додај фасциклу"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "АЛБУМИ"
+
+msgid "All Photos"
+msgstr "Све фотографије"
+
+msgid "Favorites"
+msgstr "Омиљене"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Скенирање фото-библиотеке..."
+
+msgid "Importing photos..."
+msgstr "Увоз фотографија..."
+
+msgid "{count} photos ready"
+msgstr "Спремно фотографија: {count}"
+
+msgid "Photo removed"
+msgstr "Фотографија уклоњена"
+
+msgid "Loading full-resolution image..."
+msgstr "Учитавање слике у пуној резолуцији..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Унесите текст за филтрирање по имену или фасцикли..."
+
+msgid "{count} items"
+msgstr "Ставки: {count}"
+
+msgid "Scanning Photo Library..."
+msgstr "Скенирање фото-библиотеке..."
+
+msgid "No Photos Found"
+msgstr "Није пронађена ниједна фотографија"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Кликните на Додај фасциклу изнад да бисте прегледали слике из било ког директоријума."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Умањи"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Поништи зум и ротацију (0)"
+
+msgid "Zoom In"
+msgstr "Увећај"
+
+msgid "Rotate 90° (R)"
+msgstr "Ротирај за 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Окрени хоризонтално"
+
+msgid "Toggle Favorite (F)"
+msgstr "Укључи/искључи омиљено (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Пројекција слајдова (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Детаљи фотографије (I)"
+
+msgid "Delete Photo"
+msgstr "Обриши фотографију"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Претражи фотографије (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Мање сличице"
+
+msgid "Larger Thumbnails"
+msgstr "Веће сличице"
+
+msgid "Start Slideshow (F5)"
+msgstr "Покрени пројекцију слајдова (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Поново скенирај библиотеку (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Увези фасциклу са фотографијама (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Трајно обрисати ову фотографију?"
+
+msgid "Delete"
+msgstr "Обриши"
+
+msgid "Cancel"
+msgstr "Откажи"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "ДЕТАЉИ ФОТОГРАФИЈЕ"
+
+msgid "Unknown"
+msgstr "Непознато"
+
+msgid "Title"
+msgstr "Наслов"
+
+msgid "Dimensions"
+msgstr "Димензије"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "Size"
+msgstr "Величина"
+
+msgid "Modified"
+msgstr "Измењено"
+
+msgid "Album"
+msgstr "Албум"
+
+msgid "Path"
+msgstr "Путања"
+
+# File Dialogs
+msgid "Images"
+msgstr "Слике"
+
+msgid "All Files"
+msgstr "Све датотеке"
+
+msgid "Add Photo Folder"
+msgstr "Додај фасциклу са фотографијама"
+
+msgid "Open Photos"
+msgstr "Отвори фотографије"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Датотека"
+
+msgid "_Open Photos..."
+msgstr "_Отвори фотографије..."
+
+msgid "Add _Folder..."
+msgstr "Додај _фасциклу..."
+
+msgid "_Refresh Library"
+msgstr "_Освежи библиотеку"
+
+msgid "_Quit"
+msgstr "_Изађи"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Приказ"
+
+msgid "Show _Sidebar"
+msgstr "Прикажи _бочну траку"
+
+msgid "_Slideshow"
+msgstr "Пројекција _слајдова"
+
+msgid "Photo _Info"
+msgstr "_Подаци о фотографији"
+
+msgid "Theme: System"
+msgstr "Тема: Системска"
+
+msgid "Theme: Light"
+msgstr "Тема: Светла"
+
+msgid "Theme: Dark"
+msgstr "Тема: Тамна"
+
+msgid "Theme: Live"
+msgstr "Тема: Жива"

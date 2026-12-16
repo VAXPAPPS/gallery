@@ -1,0 +1,199 @@
+# VAXP Gallery — Vietnamese Translation (vi_VN)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Thư viện ảnh"
+
+msgid "Grid"
+msgstr "Lưới"
+
+msgid "Add Folder"
+msgstr "Thêm thư mục"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBUM"
+
+msgid "All Photos"
+msgstr "Tất cả ảnh"
+
+msgid "Favorites"
+msgstr "Yêu thích"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Đang quét thư viện ảnh..."
+
+msgid "Importing photos..."
+msgstr "Đang nhập ảnh..."
+
+msgid "{count} photos ready"
+msgstr "{count} ảnh đã sẵn sàng"
+
+msgid "Photo removed"
+msgstr "Đã xóa ảnh"
+
+msgid "Loading full-resolution image..."
+msgstr "Đang tải ảnh độ phân giải đầy đủ..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Nhập để lọc ảnh theo tên hoặc thư mục..."
+
+msgid "{count} items"
+msgstr "{count} mục"
+
+msgid "Scanning Photo Library..."
+msgstr "Đang quét thư viện ảnh..."
+
+msgid "No Photos Found"
+msgstr "Không tìm thấy ảnh nào"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Nhấp vào Thêm thư mục ở trên để duyệt ảnh từ bất kỳ thư mục nào."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Thu nhỏ"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Đặt lại thu phóng và xoay (0)"
+
+msgid "Zoom In"
+msgstr "Phóng to"
+
+msgid "Rotate 90° (R)"
+msgstr "Xoay 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Lật ngang"
+
+msgid "Toggle Favorite (F)"
+msgstr "Bật/tắt yêu thích (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Trình chiếu (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Chi tiết ảnh (I)"
+
+msgid "Delete Photo"
+msgstr "Xóa ảnh"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Tìm kiếm ảnh (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Hình thu nhỏ nhỏ hơn"
+
+msgid "Larger Thumbnails"
+msgstr "Hình thu nhỏ lớn hơn"
+
+msgid "Start Slideshow (F5)"
+msgstr "Bắt đầu trình chiếu (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Quét lại thư viện (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Nhập thư mục ảnh (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Xóa vĩnh viễn ảnh này?"
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "CHI TIẾT ẢNH"
+
+msgid "Unknown"
+msgstr "Không rõ"
+
+msgid "Title"
+msgstr "Tiêu đề"
+
+msgid "Dimensions"
+msgstr "Kích thước"
+
+msgid "Format"
+msgstr "Định dạng"
+
+msgid "Size"
+msgstr "Dung lượng"
+
+msgid "Modified"
+msgstr "Đã sửa đổi"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Path"
+msgstr "Đường dẫn"
+
+# File Dialogs
+msgid "Images"
+msgstr "Hình ảnh"
+
+msgid "All Files"
+msgstr "Tất cả tệp"
+
+msgid "Add Photo Folder"
+msgstr "Thêm thư mục ảnh"
+
+msgid "Open Photos"
+msgstr "Mở ảnh"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Tệp"
+
+msgid "_Open Photos..."
+msgstr "_Mở ảnh..."
+
+msgid "Add _Folder..."
+msgstr "Thêm _thư mục..."
+
+msgid "_Refresh Library"
+msgstr "_Làm mới thư viện"
+
+msgid "_Quit"
+msgstr "Th_oát"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Hiển thị"
+
+msgid "Show _Sidebar"
+msgstr "Hiện _thanh bên"
+
+msgid "_Slideshow"
+msgstr "_Trình chiếu"
+
+msgid "Photo _Info"
+msgstr "_Thông tin ảnh"
+
+msgid "Theme: System"
+msgstr "Giao diện: Hệ thống"
+
+msgid "Theme: Light"
+msgstr "Giao diện: Sáng"
+
+msgid "Theme: Dark"
+msgstr "Giao diện: Tối"
+
+msgid "Theme: Live"
+msgstr "Giao diện: Động"

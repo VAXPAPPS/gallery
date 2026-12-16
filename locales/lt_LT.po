@@ -1,0 +1,199 @@
+# VAXP Gallery — Lithuanian Translation (lt_LT)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: lt_LT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galerija"
+
+msgid "Grid"
+msgstr "Tinklelis"
+
+msgid "Add Folder"
+msgstr "Pridėti aplanką"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBUMAI"
+
+msgid "All Photos"
+msgstr "Visos nuotraukos"
+
+msgid "Favorites"
+msgstr "Mėgstamiausios"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Nuskaitoma nuotraukų biblioteka..."
+
+msgid "Importing photos..."
+msgstr "Importuojamos nuotraukos..."
+
+msgid "{count} photos ready"
+msgstr "Paruošta nuotraukų: {count}"
+
+msgid "Photo removed"
+msgstr "Nuotrauka pašalinta"
+
+msgid "Loading full-resolution image..."
+msgstr "Įkeliamas visos raiškos vaizdas..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Įveskite, kad filtruotumėte nuotraukas pagal pavadinimą arba aplanką..."
+
+msgid "{count} items"
+msgstr "Elementų: {count}"
+
+msgid "Scanning Photo Library..."
+msgstr "Nuskaitoma nuotraukų biblioteka..."
+
+msgid "No Photos Found"
+msgstr "Nuotraukų nerasta"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Spustelėkite „Pridėti aplanką“ viršuje, kad naršytumėte vaizdus iš bet kurio katalogo."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Atitolinti"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Atstatyti mastelį ir pasukimą (0)"
+
+msgid "Zoom In"
+msgstr "Priartinti"
+
+msgid "Rotate 90° (R)"
+msgstr "Pasukti 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Apversti horizontaliai"
+
+msgid "Toggle Favorite (F)"
+msgstr "Perjungti mėgstamą (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Skaidrių peržiūra (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Nuotraukos informacija (I)"
+
+msgid "Delete Photo"
+msgstr "Ištrinti nuotrauką"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Ieškoti nuotraukų (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Mažesnės miniatiūros"
+
+msgid "Larger Thumbnails"
+msgstr "Didesnės miniatiūros"
+
+msgid "Start Slideshow (F5)"
+msgstr "Pradėti skaidrių peržiūrą (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Iš naujo nuskaityti biblioteką (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Importuoti nuotraukų aplanką (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Ištrinti šią nuotrauką negrįžtamai?"
+
+msgid "Delete"
+msgstr "Ištrinti"
+
+msgid "Cancel"
+msgstr "Atšaukti"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "NUOTRAUKOS INFORMACIJA"
+
+msgid "Unknown"
+msgstr "Nežinoma"
+
+msgid "Title"
+msgstr "Pavadinimas"
+
+msgid "Dimensions"
+msgstr "Matmenys"
+
+msgid "Format"
+msgstr "Formatas"
+
+msgid "Size"
+msgstr "Dydis"
+
+msgid "Modified"
+msgstr "Pakeista"
+
+msgid "Album"
+msgstr "Albumas"
+
+msgid "Path"
+msgstr "Kelias"
+
+# File Dialogs
+msgid "Images"
+msgstr "Vaizdai"
+
+msgid "All Files"
+msgstr "Visi failai"
+
+msgid "Add Photo Folder"
+msgstr "Pridėti nuotraukų aplanką"
+
+msgid "Open Photos"
+msgstr "Atidaryti nuotraukas"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Failas"
+
+msgid "_Open Photos..."
+msgstr "_Atidaryti nuotraukas..."
+
+msgid "Add _Folder..."
+msgstr "Pridėti a_planką..."
+
+msgid "_Refresh Library"
+msgstr "At_naujinti biblioteką"
+
+msgid "_Quit"
+msgstr "_Išeiti"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Rodinys"
+
+msgid "Show _Sidebar"
+msgstr "Rodyti _šoninę juostą"
+
+msgid "_Slideshow"
+msgstr "_Skaidrių peržiūra"
+
+msgid "Photo _Info"
+msgstr "Nuotraukos _informacija"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Šviesi"
+
+msgid "Theme: Dark"
+msgstr "Tema: Tamsi"
+
+msgid "Theme: Live"
+msgstr "Tema: Gyva"

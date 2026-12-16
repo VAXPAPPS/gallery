@@ -1,0 +1,199 @@
+# VAXP Gallery — Uzbek Translation (uz_UZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: uz_UZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galereya"
+
+msgid "Grid"
+msgstr "To'r"
+
+msgid "Add Folder"
+msgstr "Jild qo'shish"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBOMLAR"
+
+msgid "All Photos"
+msgstr "Barcha suratlar"
+
+msgid "Favorites"
+msgstr "Saralanganlar"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Suratlar kutubxonasi skanerlanmoqda..."
+
+msgid "Importing photos..."
+msgstr "Suratlar import qilinmoqda..."
+
+msgid "{count} photos ready"
+msgstr "{count} ta surat tayyor"
+
+msgid "Photo removed"
+msgstr "Surat olib tashlandi"
+
+msgid "Loading full-resolution image..."
+msgstr "To'liq aniqlikdagi tasvir yuklanmoqda..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Suratlarni nomi yoki jildi bo'yicha filtrlash uchun yozing..."
+
+msgid "{count} items"
+msgstr "{count} ta element"
+
+msgid "Scanning Photo Library..."
+msgstr "Suratlar kutubxonasi skanerlanmoqda..."
+
+msgid "No Photos Found"
+msgstr "Suratlar topilmadi"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Istalgan katalogdagi tasvirlarni ko'rish uchun yuqoridagi Jild qo'shish tugmasini bosing."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Kichiklashtirish"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Masshtab va burilishni tiklash (0)"
+
+msgid "Zoom In"
+msgstr "Kattalashtirish"
+
+msgid "Rotate 90° (R)"
+msgstr "90° burish (R)"
+
+msgid "Flip Horizontal"
+msgstr "Gorizontal aks ettirish"
+
+msgid "Toggle Favorite (F)"
+msgstr "Saralanganlarga qo'shish/ochirish (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Slayd-shou (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Surat tafsilotlari (I)"
+
+msgid "Delete Photo"
+msgstr "Suratni o'chirish"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Suratlarni qidirish (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Kichikroq eskizlar"
+
+msgid "Larger Thumbnails"
+msgstr "Kattaroq eskizlar"
+
+msgid "Start Slideshow (F5)"
+msgstr "Slayd-shouni boshlash (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Kutubxonani qayta skanerlash (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Suratlar jildini import qilish (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Ushbu surat butunlay o'chirilsinmi?"
+
+msgid "Delete"
+msgstr "O'chirish"
+
+msgid "Cancel"
+msgstr "Bekor qilish"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "SURAT TAFSILOTLARI"
+
+msgid "Unknown"
+msgstr "Noma'lum"
+
+msgid "Title"
+msgstr "Sarlavha"
+
+msgid "Dimensions"
+msgstr "O'lchamlari"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Size"
+msgstr "Hajmi"
+
+msgid "Modified"
+msgstr "O'zgartirilgan"
+
+msgid "Album"
+msgstr "Albom"
+
+msgid "Path"
+msgstr "Yo'l"
+
+# File Dialogs
+msgid "Images"
+msgstr "Tasvirlar"
+
+msgid "All Files"
+msgstr "Barcha fayllar"
+
+msgid "Add Photo Folder"
+msgstr "Suratlar jildini qo'shish"
+
+msgid "Open Photos"
+msgstr "Suratlarni ochish"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Fayl"
+
+msgid "_Open Photos..."
+msgstr "_Suratlarni ochish..."
+
+msgid "Add _Folder..."
+msgstr "_Jild qo'shish..."
+
+msgid "_Refresh Library"
+msgstr "_Kutubxonani yangilash"
+
+msgid "_Quit"
+msgstr "_Chiqish"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Ko'rinish"
+
+msgid "Show _Sidebar"
+msgstr "_Yon panelni ko'rsatish"
+
+msgid "_Slideshow"
+msgstr "_Slayd-shou"
+
+msgid "Photo _Info"
+msgstr "Surat _ma'lumotlari"
+
+msgid "Theme: System"
+msgstr "Mavzu: Tizim"
+
+msgid "Theme: Light"
+msgstr "Mavzu: Yorug'"
+
+msgid "Theme: Dark"
+msgstr "Mavzu: Qorong'i"
+
+msgid "Theme: Live"
+msgstr "Mavzu: Jonli"

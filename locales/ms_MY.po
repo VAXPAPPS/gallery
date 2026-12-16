@@ -1,0 +1,199 @@
+# VAXP Gallery — Malay Translation (ms_MY)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: ms_MY\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galeri"
+
+msgid "Grid"
+msgstr "Grid"
+
+msgid "Add Folder"
+msgstr "Tambah Folder"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBUM"
+
+msgid "All Photos"
+msgstr "Semua Foto"
+
+msgid "Favorites"
+msgstr "Kegemaran"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Mengimbas pustaka foto..."
+
+msgid "Importing photos..."
+msgstr "Mengimport foto..."
+
+msgid "{count} photos ready"
+msgstr "{count} foto sedia"
+
+msgid "Photo removed"
+msgstr "Foto dialih keluar"
+
+msgid "Loading full-resolution image..."
+msgstr "Memuatkan imej resolusi penuh..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Taip untuk menapis foto mengikut nama atau folder..."
+
+msgid "{count} items"
+msgstr "{count} item"
+
+msgid "Scanning Photo Library..."
+msgstr "Mengimbas Pustaka Foto..."
+
+msgid "No Photos Found"
+msgstr "Tiada Foto Ditemui"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Klik Tambah Folder di atas untuk menyemak imbas imej dari mana-mana direktori."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Zum Keluar"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Tetapkan Semula Zum & Putaran (0)"
+
+msgid "Zoom In"
+msgstr "Zum Masuk"
+
+msgid "Rotate 90° (R)"
+msgstr "Putar 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Balik Mendatar"
+
+msgid "Toggle Favorite (F)"
+msgstr "Togol Kegemaran (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Tayangan Slaid (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Butiran Foto (I)"
+
+msgid "Delete Photo"
+msgstr "Padam Foto"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Cari Foto (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Imej Kecil Lebih Kecil"
+
+msgid "Larger Thumbnails"
+msgstr "Imej Kecil Lebih Besar"
+
+msgid "Start Slideshow (F5)"
+msgstr "Mulakan Tayangan Slaid (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Imbas Semula Pustaka (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Import Folder Foto (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Padam foto ini secara kekal?"
+
+msgid "Delete"
+msgstr "Padam"
+
+msgid "Cancel"
+msgstr "Batal"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "BUTIRAN FOTO"
+
+msgid "Unknown"
+msgstr "Tidak diketahui"
+
+msgid "Title"
+msgstr "Tajuk"
+
+msgid "Dimensions"
+msgstr "Dimensi"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Size"
+msgstr "Saiz"
+
+msgid "Modified"
+msgstr "Diubah suai"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Path"
+msgstr "Laluan"
+
+# File Dialogs
+msgid "Images"
+msgstr "Imej"
+
+msgid "All Files"
+msgstr "Semua Fail"
+
+msgid "Add Photo Folder"
+msgstr "Tambah Folder Foto"
+
+msgid "Open Photos"
+msgstr "Buka Foto"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Fail"
+
+msgid "_Open Photos..."
+msgstr "_Buka Foto..."
+
+msgid "Add _Folder..."
+msgstr "Tambah _Folder..."
+
+msgid "_Refresh Library"
+msgstr "_Segar Semula Pustaka"
+
+msgid "_Quit"
+msgstr "_Keluar"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Paparan"
+
+msgid "Show _Sidebar"
+msgstr "Tunjukkan _Bar Sisi"
+
+msgid "_Slideshow"
+msgstr "_Tayangan Slaid"
+
+msgid "Photo _Info"
+msgstr "_Maklumat Foto"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Cerah"
+
+msgid "Theme: Dark"
+msgstr "Tema: Gelap"
+
+msgid "Theme: Live"
+msgstr "Tema: Langsung"

@@ -3,6 +3,7 @@
 /// @brief 60fps Skia GPU photo lightbox viewport (zoom/pan/rotate/flip), cover-fit thumbnails,
 ///        ambient gallery backdrop, and custom vector toolbar glyphs.
 
+#include "core/i18n.hpp"
 #include "enki/app/theme.hpp"
 #include "enki/rendering/canvas.hpp"
 #include "enki/rendering/color.hpp"
@@ -138,7 +139,7 @@ inline WidgetPtr lightboxViewportCanvas(const std::string& img_path,
             if (sz.width <= 10.0f || sz.height <= 10.0f) return;
             auto img = img_path.empty() ? nullptr : ImageCache::getOrLoad(img_path);
             if (!img || img->getWidth() <= 0 || img->getHeight() <= 0) {
-                std::string msg = "Loading full-resolution image...";
+                std::string msg = i18n::tr("Loading full-resolution image...");
                 float tw = c.measureText(msg, 13.0f, nullptr, false);
                 c.drawText(msg, Point{(sz.width - tw) * 0.5f, sz.height * 0.5f},
                            makeFill(theme.disabled_text), 13.0f, nullptr, false);
@@ -192,12 +193,12 @@ inline WidgetPtr lightboxViewportCanvas(const std::string& img_path,
 
 // ── Vector Toolbar Icons ──
 
-inline WidgetPtr sidebarGlyph(Color color, float size = 15.0f) {
+inline WidgetPtr sidebarGlyph(Color color, float size = 15.0f, bool rtl = false) {
     return detail::canvasPainter({
-        .painter = [color](Canvas& c, Size sz) {
+        .painter = [color, rtl](Canvas& c, Size sz) {
             Rect r{1.5f, 2.5f, sz.width - 3.0f, sz.height - 5.0f};
             c.drawRRect(r, BorderRadius::circular(2.5f), makeStroke(color, 1.35f));
-            float sx = r.x + r.width * 0.36f;
+            float sx = r.x + r.width * (rtl ? 0.64f : 0.36f);
             c.drawLine(Point{sx, r.y}, Point{sx, r.bottom()}, makeStroke(color, 1.35f));
         },
         .width = StyleValue::point(size), .height = StyleValue::point(size),

@@ -1,0 +1,199 @@
+# VAXP Gallery — Bengali Translation (bn_BD)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "গ্যালারি"
+
+msgid "Grid"
+msgstr "গ্রিড"
+
+msgid "Add Folder"
+msgstr "ফোল্ডার যোগ করুন"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "অ্যালবাম"
+
+msgid "All Photos"
+msgstr "সব ছবি"
+
+msgid "Favorites"
+msgstr "পছন্দসমূহ"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "ছবির লাইব্রেরি স্ক্যান করা হচ্ছে..."
+
+msgid "Importing photos..."
+msgstr "ছবি আমদানি করা হচ্ছে..."
+
+msgid "{count} photos ready"
+msgstr "{count}টি ছবি প্রস্তুত"
+
+msgid "Photo removed"
+msgstr "ছবি সরানো হয়েছে"
+
+msgid "Loading full-resolution image..."
+msgstr "পূর্ণ-রেজোলিউশনের ছবি লোড হচ্ছে..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "নাম বা ফোল্ডার অনুযায়ী ছবি ফিল্টার করতে লিখুন..."
+
+msgid "{count} items"
+msgstr "{count}টি আইটেম"
+
+msgid "Scanning Photo Library..."
+msgstr "ছবির লাইব্রেরি স্ক্যান করা হচ্ছে..."
+
+msgid "No Photos Found"
+msgstr "কোনো ছবি পাওয়া যায়নি"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "যেকোনো ডিরেক্টরি থেকে ছবি ব্রাউজ করতে উপরে 'ফোল্ডার যোগ করুন'-এ ক্লিক করুন।"
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "জুম আউট"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "জুম ও ঘূর্ণন রিসেট করুন (0)"
+
+msgid "Zoom In"
+msgstr "জুম ইন"
+
+msgid "Rotate 90° (R)"
+msgstr "৯০° ঘোরান (R)"
+
+msgid "Flip Horizontal"
+msgstr "অনুভূমিকভাবে উল্টান"
+
+msgid "Toggle Favorite (F)"
+msgstr "পছন্দে যোগ/অপসারণ করুন (F)"
+
+msgid "Slideshow (Space)"
+msgstr "স্লাইডশো (Space)"
+
+msgid "Photo Details (I)"
+msgstr "ছবির বিবরণ (I)"
+
+msgid "Delete Photo"
+msgstr "ছবি মুছে ফেলুন"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "ছবি খুঁজুন (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "ছোট থাম্বনেইল"
+
+msgid "Larger Thumbnails"
+msgstr "বড় থাম্বনেইল"
+
+msgid "Start Slideshow (F5)"
+msgstr "স্লাইডশো শুরু করুন (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "লাইব্রেরি পুনরায় স্ক্যান করুন (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "ছবির ফোল্ডার আমদানি করুন (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "এই ছবিটি স্থায়ীভাবে মুছে ফেলবেন?"
+
+msgid "Delete"
+msgstr "মুছে ফেলুন"
+
+msgid "Cancel"
+msgstr "বাতিল"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "ছবির বিবরণ"
+
+msgid "Unknown"
+msgstr "অজানা"
+
+msgid "Title"
+msgstr "শিরোনাম"
+
+msgid "Dimensions"
+msgstr "মাত্রা"
+
+msgid "Format"
+msgstr "ফরম্যাট"
+
+msgid "Size"
+msgstr "আকার"
+
+msgid "Modified"
+msgstr "পরিবর্তিত"
+
+msgid "Album"
+msgstr "অ্যালবাম"
+
+msgid "Path"
+msgstr "পথ"
+
+# File Dialogs
+msgid "Images"
+msgstr "ছবি"
+
+msgid "All Files"
+msgstr "সব ফাইল"
+
+msgid "Add Photo Folder"
+msgstr "ছবির ফোল্ডার যোগ করুন"
+
+msgid "Open Photos"
+msgstr "ছবি খুলুন"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_ফাইল"
+
+msgid "_Open Photos..."
+msgstr "ছবি _খুলুন..."
+
+msgid "Add _Folder..."
+msgstr "_ফোল্ডার যোগ করুন..."
+
+msgid "_Refresh Library"
+msgstr "লাইব্রেরি _রিফ্রেশ করুন"
+
+msgid "_Quit"
+msgstr "_প্রস্থান"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_দৃশ্য"
+
+msgid "Show _Sidebar"
+msgstr "_সাইডবার দেখান"
+
+msgid "_Slideshow"
+msgstr "_স্লাইডশো"
+
+msgid "Photo _Info"
+msgstr "ছবির _তথ্য"
+
+msgid "Theme: System"
+msgstr "থিম: সিস্টেম"
+
+msgid "Theme: Light"
+msgstr "থিম: হালকা"
+
+msgid "Theme: Dark"
+msgstr "থিম: গাঢ়"
+
+msgid "Theme: Live"
+msgstr "থিম: লাইভ"

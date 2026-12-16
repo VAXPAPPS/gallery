@@ -1,0 +1,199 @@
+# VAXP Gallery — Croatian Translation (hr_HR)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: hr_HR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galerija"
+
+msgid "Grid"
+msgstr "Mreža"
+
+msgid "Add Folder"
+msgstr "Dodaj mapu"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBUMI"
+
+msgid "All Photos"
+msgstr "Sve fotografije"
+
+msgid "Favorites"
+msgstr "Omiljene"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Skeniranje biblioteke fotografija..."
+
+msgid "Importing photos..."
+msgstr "Uvoz fotografija..."
+
+msgid "{count} photos ready"
+msgstr "{count} fotografija spremno"
+
+msgid "Photo removed"
+msgstr "Fotografija uklonjena"
+
+msgid "Loading full-resolution image..."
+msgstr "Učitavanje slike u punoj razlučivosti..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Upišite za filtriranje fotografija po nazivu ili mapi..."
+
+msgid "{count} items"
+msgstr "{count} stavki"
+
+msgid "Scanning Photo Library..."
+msgstr "Skeniranje biblioteke fotografija..."
+
+msgid "No Photos Found"
+msgstr "Nema pronađenih fotografija"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Kliknite Dodaj mapu iznad za pregledavanje slika iz bilo kojeg direktorija."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Umanji"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Vrati uvećanje i rotaciju (0)"
+
+msgid "Zoom In"
+msgstr "Uvećaj"
+
+msgid "Rotate 90° (R)"
+msgstr "Rotiraj za 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Okreni vodoravno"
+
+msgid "Toggle Favorite (F)"
+msgstr "Uključi/isključi omiljeno (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Projekcija (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Pojedinosti fotografije (I)"
+
+msgid "Delete Photo"
+msgstr "Izbriši fotografiju"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Pretraži fotografije (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Manje minijature"
+
+msgid "Larger Thumbnails"
+msgstr "Veće minijature"
+
+msgid "Start Slideshow (F5)"
+msgstr "Pokreni projekciju (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Ponovno skeniraj biblioteku (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Uvezi mapu s fotografijama (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Trajno izbrisati ovu fotografiju?"
+
+msgid "Delete"
+msgstr "Izbriši"
+
+msgid "Cancel"
+msgstr "Odustani"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "POJEDINOSTI FOTOGRAFIJE"
+
+msgid "Unknown"
+msgstr "Nepoznato"
+
+msgid "Title"
+msgstr "Naslov"
+
+msgid "Dimensions"
+msgstr "Dimenzije"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Size"
+msgstr "Veličina"
+
+msgid "Modified"
+msgstr "Izmijenjeno"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Path"
+msgstr "Putanja"
+
+# File Dialogs
+msgid "Images"
+msgstr "Slike"
+
+msgid "All Files"
+msgstr "Sve datoteke"
+
+msgid "Add Photo Folder"
+msgstr "Dodaj mapu s fotografijama"
+
+msgid "Open Photos"
+msgstr "Otvori fotografije"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Datoteka"
+
+msgid "_Open Photos..."
+msgstr "_Otvori fotografije..."
+
+msgid "Add _Folder..."
+msgstr "Dodaj _mapu..."
+
+msgid "_Refresh Library"
+msgstr "_Osvježi biblioteku"
+
+msgid "_Quit"
+msgstr "_Izađi"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Prikaz"
+
+msgid "Show _Sidebar"
+msgstr "Prikaži _bočnu traku"
+
+msgid "_Slideshow"
+msgstr "Pro_jekcija"
+
+msgid "Photo _Info"
+msgstr "_Podaci o fotografiji"
+
+msgid "Theme: System"
+msgstr "Tema: Sustav"
+
+msgid "Theme: Light"
+msgstr "Tema: Svijetla"
+
+msgid "Theme: Dark"
+msgstr "Tema: Tamna"
+
+msgid "Theme: Live"
+msgstr "Tema: Živa"

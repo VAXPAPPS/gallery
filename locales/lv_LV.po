@@ -1,0 +1,199 @@
+# VAXP Gallery — Latvian Translation (lv_LV)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: lv_LV\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galerija"
+
+msgid "Grid"
+msgstr "Režģis"
+
+msgid "Add Folder"
+msgstr "Pievienot mapi"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBUMI"
+
+msgid "All Photos"
+msgstr "Visi fotoattēli"
+
+msgid "Favorites"
+msgstr "Izlase"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Skenē fotoattēlu bibliotēku..."
+
+msgid "Importing photos..."
+msgstr "Importē fotoattēlus..."
+
+msgid "{count} photos ready"
+msgstr "{count} fotoattēli gatavi"
+
+msgid "Photo removed"
+msgstr "Fotoattēls noņemts"
+
+msgid "Loading full-resolution image..."
+msgstr "Ielādē pilnas izšķirtspējas attēlu..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Rakstiet, lai filtrētu fotoattēlus pēc nosaukuma vai mapes..."
+
+msgid "{count} items"
+msgstr "{count} vienumi"
+
+msgid "Scanning Photo Library..."
+msgstr "Skenē fotoattēlu bibliotēku..."
+
+msgid "No Photos Found"
+msgstr "Fotoattēli nav atrasti"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Noklikšķiniet uz Pievienot mapi augšpusē, lai pārlūkotu attēlus no jebkura direktorija."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Tālināt"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Atiestatīt mērogu un pagriešanu (0)"
+
+msgid "Zoom In"
+msgstr "Tuvināt"
+
+msgid "Rotate 90° (R)"
+msgstr "Pagriezt par 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Apmest horizontāli"
+
+msgid "Toggle Favorite (F)"
+msgstr "Pārslēgt izlasi (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Slaidrāde (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Fotoattēla informācija (I)"
+
+msgid "Delete Photo"
+msgstr "Dzēst fotoattēlu"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Meklēt fotoattēlus (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Mazāki sīktēli"
+
+msgid "Larger Thumbnails"
+msgstr "Lielāki sīktēli"
+
+msgid "Start Slideshow (F5)"
+msgstr "Sākt slaidrādi (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Atkārtoti skenēt bibliotēku (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Importēt fotoattēlu mapi (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Vai neatgriezeniski dzēst šo fotoattēlu?"
+
+msgid "Delete"
+msgstr "Dzēst"
+
+msgid "Cancel"
+msgstr "Atcelt"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "FOTOATTĒLA INFORMĀCIJA"
+
+msgid "Unknown"
+msgstr "Nezināms"
+
+msgid "Title"
+msgstr "Nosaukums"
+
+msgid "Dimensions"
+msgstr "Izmēri"
+
+msgid "Format"
+msgstr "Formāts"
+
+msgid "Size"
+msgstr "Lielums"
+
+msgid "Modified"
+msgstr "Mainīts"
+
+msgid "Album"
+msgstr "Albums"
+
+msgid "Path"
+msgstr "Ceļš"
+
+# File Dialogs
+msgid "Images"
+msgstr "Attēli"
+
+msgid "All Files"
+msgstr "Visi faili"
+
+msgid "Add Photo Folder"
+msgstr "Pievienot fotoattēlu mapi"
+
+msgid "Open Photos"
+msgstr "Atvērt fotoattēlus"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Fails"
+
+msgid "_Open Photos..."
+msgstr "_Atvērt fotoattēlus..."
+
+msgid "Add _Folder..."
+msgstr "Pievienot _mapi..."
+
+msgid "_Refresh Library"
+msgstr "_Atsvaidzināt bibliotēku"
+
+msgid "_Quit"
+msgstr "_Iziet"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Skats"
+
+msgid "Show _Sidebar"
+msgstr "Rādīt _sānjoslu"
+
+msgid "_Slideshow"
+msgstr "_Slaidrāde"
+
+msgid "Photo _Info"
+msgstr "Fotoattēla _informācija"
+
+msgid "Theme: System"
+msgstr "Motīvs: Sistēma"
+
+msgid "Theme: Light"
+msgstr "Motīvs: Gaišs"
+
+msgid "Theme: Dark"
+msgstr "Motīvs: Tumšs"
+
+msgid "Theme: Live"
+msgstr "Motīvs: Dzīvais"

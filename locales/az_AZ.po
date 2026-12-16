@@ -1,0 +1,199 @@
+# VAXP Gallery — Azerbaijani Translation (az_AZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: az_AZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Qalereya"
+
+msgid "Grid"
+msgstr "Tor"
+
+msgid "Add Folder"
+msgstr "Qovluq əlavə et"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBOMLAR"
+
+msgid "All Photos"
+msgstr "Bütün fotolar"
+
+msgid "Favorites"
+msgstr "Sevimlilər"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Foto kitabxanası skan edilir..."
+
+msgid "Importing photos..."
+msgstr "Fotolar idxal edilir..."
+
+msgid "{count} photos ready"
+msgstr "{count} foto hazırdır"
+
+msgid "Photo removed"
+msgstr "Foto silindi"
+
+msgid "Loading full-resolution image..."
+msgstr "Tam təsvir ölçülü şəkil yüklənir..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Fotoları ad və ya qovluğa görə süzgəcdən keçirmək üçün yazın..."
+
+msgid "{count} items"
+msgstr "{count} element"
+
+msgid "Scanning Photo Library..."
+msgstr "Foto Kitabxanası Skan Edilir..."
+
+msgid "No Photos Found"
+msgstr "Foto tapılmadı"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "İstənilən qovluqdan şəkillərə baxmaq üçün yuxarıdakı Qovluq əlavə et düyməsinə klikləyin."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Kiçilt"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Miqyası və fırlatmanı sıfırla (0)"
+
+msgid "Zoom In"
+msgstr "Böyüt"
+
+msgid "Rotate 90° (R)"
+msgstr "90° fırlat (R)"
+
+msgid "Flip Horizontal"
+msgstr "Üfüqi çevir"
+
+msgid "Toggle Favorite (F)"
+msgstr "Sevimlilərə əlavə et/çıxar (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Slayd-şou (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Foto təfərrüatları (I)"
+
+msgid "Delete Photo"
+msgstr "Fotonu sil"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Fotoları axtar (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Daha kiçik miniatürlər"
+
+msgid "Larger Thumbnails"
+msgstr "Daha böyük miniatürlər"
+
+msgid "Start Slideshow (F5)"
+msgstr "Slayd-şounu başlat (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Kitabxananı yenidən skan et (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Foto qovluğunu idxal et (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Bu foto həmişəlik silinsin?"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Cancel"
+msgstr "Ləğv et"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "FOTO TƏFƏRRÜATLARI"
+
+msgid "Unknown"
+msgstr "Naməlum"
+
+msgid "Title"
+msgstr "Başlıq"
+
+msgid "Dimensions"
+msgstr "Ölçülər"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Size"
+msgstr "Ölçü"
+
+msgid "Modified"
+msgstr "Dəyişdirilib"
+
+msgid "Album"
+msgstr "Albom"
+
+msgid "Path"
+msgstr "Yol"
+
+# File Dialogs
+msgid "Images"
+msgstr "Şəkillər"
+
+msgid "All Files"
+msgstr "Bütün fayllar"
+
+msgid "Add Photo Folder"
+msgstr "Foto qovluğu əlavə et"
+
+msgid "Open Photos"
+msgstr "Fotoları aç"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Fayl"
+
+msgid "_Open Photos..."
+msgstr "Fotoları _aç..."
+
+msgid "Add _Folder..."
+msgstr "_Qovluq əlavə et..."
+
+msgid "_Refresh Library"
+msgstr "Kitabxananı _yenilə"
+
+msgid "_Quit"
+msgstr "_Çıxış"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Görünüş"
+
+msgid "Show _Sidebar"
+msgstr "_Yan paneli göstər"
+
+msgid "_Slideshow"
+msgstr "_Slayd-şou"
+
+msgid "Photo _Info"
+msgstr "Foto _məlumatı"
+
+msgid "Theme: System"
+msgstr "Mövzu: Sistem"
+
+msgid "Theme: Light"
+msgstr "Mövzu: Açıq"
+
+msgid "Theme: Dark"
+msgstr "Mövzu: Tünd"
+
+msgid "Theme: Live"
+msgstr "Mövzu: Canlı"

@@ -1,0 +1,199 @@
+# VAXP Gallery — Catalan Translation (ca_ES)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: ca_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galeria"
+
+msgid "Grid"
+msgstr "Graella"
+
+msgid "Add Folder"
+msgstr "Afegeix una carpeta"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ÀLBUMS"
+
+msgid "All Photos"
+msgstr "Totes les fotos"
+
+msgid "Favorites"
+msgstr "Preferides"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "S'està escanejant la biblioteca de fotos..."
+
+msgid "Importing photos..."
+msgstr "S'estan important les fotos..."
+
+msgid "{count} photos ready"
+msgstr "{count} fotos preparades"
+
+msgid "Photo removed"
+msgstr "Foto suprimida"
+
+msgid "Loading full-resolution image..."
+msgstr "S'està carregant la imatge a resolució completa..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Escriviu per filtrar fotos per nom o carpeta..."
+
+msgid "{count} items"
+msgstr "{count} elements"
+
+msgid "Scanning Photo Library..."
+msgstr "S'està escanejant la biblioteca de fotos..."
+
+msgid "No Photos Found"
+msgstr "No s'han trobat fotos"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Feu clic a «Afegeix una carpeta» a dalt per explorar imatges de qualsevol directori."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Allunya"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Restableix el zoom i la rotació (0)"
+
+msgid "Zoom In"
+msgstr "Apropa"
+
+msgid "Rotate 90° (R)"
+msgstr "Gira 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Capgira horitzontalment"
+
+msgid "Toggle Favorite (F)"
+msgstr "Commuta preferida (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Presentació de diapositives (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Detalls de la foto (I)"
+
+msgid "Delete Photo"
+msgstr "Suprimeix la foto"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Cerca fotos (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Miniatures més petites"
+
+msgid "Larger Thumbnails"
+msgstr "Miniatures més grans"
+
+msgid "Start Slideshow (F5)"
+msgstr "Inicia la presentació (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Torna a escanejar la biblioteca (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Importa una carpeta de fotos (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Voleu suprimir aquesta foto permanentment?"
+
+msgid "Delete"
+msgstr "Suprimeix"
+
+msgid "Cancel"
+msgstr "Cancel·la"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "DETALLS DE LA FOTO"
+
+msgid "Unknown"
+msgstr "Desconegut"
+
+msgid "Title"
+msgstr "Títol"
+
+msgid "Dimensions"
+msgstr "Dimensions"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Size"
+msgstr "Mida"
+
+msgid "Modified"
+msgstr "Modificat"
+
+msgid "Album"
+msgstr "Àlbum"
+
+msgid "Path"
+msgstr "Camí"
+
+# File Dialogs
+msgid "Images"
+msgstr "Imatges"
+
+msgid "All Files"
+msgstr "Tots els fitxers"
+
+msgid "Add Photo Folder"
+msgstr "Afegeix una carpeta de fotos"
+
+msgid "Open Photos"
+msgstr "Obre fotos"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Fitxer"
+
+msgid "_Open Photos..."
+msgstr "_Obre fotos..."
+
+msgid "Add _Folder..."
+msgstr "Afegeix una _carpeta..."
+
+msgid "_Refresh Library"
+msgstr "_Actualitza la biblioteca"
+
+msgid "_Quit"
+msgstr "_Surt"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Visualitza"
+
+msgid "Show _Sidebar"
+msgstr "Mostra la barra _lateral"
+
+msgid "_Slideshow"
+msgstr "_Presentació"
+
+msgid "Photo _Info"
+msgstr "_Informació de la foto"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Clar"
+
+msgid "Theme: Dark"
+msgstr "Tema: Fosc"
+
+msgid "Theme: Live"
+msgstr "Tema: Viu"

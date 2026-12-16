@@ -5,6 +5,7 @@
 #include "ui/gallery_app.hpp"
 #include "ui/gallery_canvas.hpp"
 #include "core/global_menu_exporter.hpp"
+#include "core/i18n.hpp"
 #include "services/native_file_dialog.hpp"
 #include "state/gallery_cubit.hpp"
 
@@ -41,13 +42,29 @@ using namespace enki;
 
 namespace {
 
-WidgetPtr makeEllipsisText(std::string str, TextStyle style, TextAlign align = TextAlign::Start) {
+WidgetPtr makeDirText(std::string str, TextStyle style, TextDirection dir,
+                      TextAlign align = TextAlign::Start) {
     auto t = std::make_shared<Text>(std::move(str), std::move(style));
-    t->max_lines  = 1;
-    t->overflow   = TextOverflow::Ellipsis;
-    t->soft_wrap  = false;
-    t->text_align = align;
+    t->text_direction = dir;
+    t->text_align     = align;
     return t;
+}
+
+WidgetPtr makeEllipsisText(std::string str, TextStyle style,
+                           TextAlign align = TextAlign::Start,
+                           TextDirection dir = i18n::text_direction()) {
+    auto t = std::make_shared<Text>(std::move(str), std::move(style));
+    t->max_lines      = 1;
+    t->overflow       = TextOverflow::Ellipsis;
+    t->soft_wrap      = false;
+    t->text_align     = align;
+    t->text_direction = dir;
+    return t;
+}
+
+std::vector<WidgetPtr> maybeMirror(std::vector<WidgetPtr> items, bool rtl) {
+    if (rtl) std::reverse(items.begin(), items.end());
+    return items;
 }
 
 TooltipOptions transparentTooltipStyle(const ThemeData& theme) {
@@ -69,15 +86,17 @@ class RenderSidebarSpring : public RenderBox {
 public:
     float progress_   = 1.0f;
     float full_width_ = 232.0f;
+    bool  rtl_        = false;
 
-    RenderSidebarSpring(float p, float fw) : progress_(p), full_width_(fw) {
+    RenderSidebarSpring(float p, float fw, bool rtl) : progress_(p), full_width_(fw), rtl_(rtl) {
         applyWidth();
     }
 
-    void update(float p, float fw) {
-        if (std::abs(progress_ - p) > 1e-4f || std::abs(full_width_ - fw) > 0.1f) {
+    void update(float p, float fw, bool rtl) {
+        if (std::abs(progress_ - p) > 1e-4f || std::abs(full_width_ - fw) > 0.1f || rtl_ != rtl) {
             progress_   = p;
             full_width_ = fw;
+            rtl_        = rtl;
             applyWidth();
             markNeedsLayout();
             markNeedsPaint();
@@ -99,7 +118,7 @@ public:
 
         const float p     = std::clamp(progress_, 0.0f, 1.08f);
         const float alpha = std::clamp(p * 1.15f, 0.0f, 1.0f);
-        const float dx    = (p - 1.0f) * 32.0f;
+        const float dx    = (rtl_ ? (1.0f - p) : (p - 1.0f)) * 32.0f;
         const float sc    = 0.93f + 0.07f * p;
 
         const Rect clip_rect{ctx.offset.x, ctx.offset.y, size_.width + 4.0f, size_.height};
@@ -138,17 +157,18 @@ class SidebarSpringWidget : public SingleChildRenderObjectWidget {
 public:
     float progress;
     float full_width;
+    bool  rtl;
 
-    SidebarSpringWidget(float p, float fw, WidgetPtr child)
+    SidebarSpringWidget(float p, float fw, bool rtl_mode, WidgetPtr child)
         : SingleChildRenderObjectWidget(Key::string("vgal_sidebar_spring"), std::move(child)),
-          progress(p), full_width(fw) {}
+          progress(p), full_width(fw), rtl(rtl_mode) {}
 
     [[nodiscard]] std::string_view typeName() const override { return "SidebarSpringWidget"; }
     [[nodiscard]] std::unique_ptr<RenderObject> createRenderObject(BuildContext&) override {
-        return std::make_unique<RenderSidebarSpring>(progress, full_width);
+        return std::make_unique<RenderSidebarSpring>(progress, full_width, rtl);
     }
     void updateRenderObject(BuildContext&, RenderObject& ro) override {
-        static_cast<RenderSidebarSpring&>(ro).update(progress, full_width);
+        static_cast<RenderSidebarSpring&>(ro).update(progress, full_width, rtl);
     }
 };
 
@@ -221,16 +241,19 @@ public:
                 }
 
                 if (st.active_viewer_index.has_value()) {
+                    const bool rtl = i18n::is_rtl();
                     if (key == 0xff53 || key == 262) { // Right arrow
                         photo_anim_dir_ = 1.0f;
                         photo_anim_p_   = 0.0f;
                         confirm_delete_ = false;
-                        cubit_->nextPhoto();
+                        if (rtl) cubit_->prevPhoto();
+                        else     cubit_->nextPhoto();
                     } else if (key == 0xff51 || key == 263) { // Left arrow
                         photo_anim_dir_ = -1.0f;
                         photo_anim_p_   = 0.0f;
                         confirm_delete_ = false;
-                        cubit_->prevPhoto();
+                        if (rtl) cubit_->nextPhoto();
+                        else     cubit_->prevPhoto();
                     } else if (key == '+' || key == '=' || key == 0xffab) {
                         cubit_->zoomBy(1.25f);
                     } else if (key == '-' || key == 0xffad) {
@@ -255,6 +278,13 @@ public:
                 }
             });
         }
+
+        locale_slot_ = I18n::onLocaleChanged().connect([this](const Locale&) {
+            if (mounted()) {
+                menu_exporter_.sync_state(currentMenuState());
+                setState([] {});
+            }
+        });
 
         // 60fps Master Animation Heartbeat (ONLY triggers setState when an animation is active!)
         frame_cb_ = SchedulerBinding::instance().addFrameCallback([this]() {
@@ -372,6 +402,10 @@ public:
             if (key_slot_ != 0)  plat->onKeyDown().disconnect(key_slot_);
             if (text_slot_ != 0) plat->onTextInput().disconnect(text_slot_);
         }
+        if (locale_slot_ != 0) {
+            I18n::onLocaleChanged().disconnect(locale_slot_);
+            locale_slot_ = 0;
+        }
         menu_exporter_.stop();
         State::dispose();
     }
@@ -389,9 +423,11 @@ public:
 
 private:
     WidgetPtr buildRootFrame(const GalleryState& st, const ThemeData& theme) {
-        const bool dark      = theme.is_dark;
-        const bool in_viewer = st.active_viewer_index.has_value();
-        const auto filtered  = st.filteredIndices();
+        const bool dark          = theme.is_dark;
+        const bool in_viewer     = st.active_viewer_index.has_value();
+        const bool rtl           = i18n::is_rtl();
+        const TextDirection dir  = i18n::text_direction();
+        const auto filtered      = st.filteredIndices();
 
         const PhotoItem* active_photo = nullptr;
         int active_vidx = -1;
@@ -402,7 +438,7 @@ private:
             }
         }
 
-        auto circleBtn = [&](WidgetPtr icon, const char* tip, std::function<void()> cb,
+        auto circleBtn = [&](WidgetPtr icon, const std::string& tip, std::function<void()> cb,
                              bool highlighted = false, Color accent_override = 0) -> WidgetPtr {
             const Color ac = (accent_override != 0) ? accent_override : theme.accent;
             WidgetPtr box = container({
@@ -417,7 +453,7 @@ private:
                 .height = 28_px,
                 .child = std::move(icon),
             });
-            if (tip && tip[0] != '\0') {
+            if (!tip.empty()) {
                 box = tooltip(std::move(box), tip, transparentTooltipStyle(theme));
             }
             return gestureDetector({
@@ -435,7 +471,7 @@ private:
                 .child = row({
                     .align_items = Align::Center,
                     .gap = 8.0f,
-                    .children = {
+                    .children = maybeMirror({
                         gestureDetector({
                             .child = container({
                                 .color = dark ? 0x1AFFFFFF : 0x10000000,
@@ -447,10 +483,11 @@ private:
                                 .child = row({
                                     .align_items = Align::Center,
                                     .gap = 5.0f,
-                                    .children = {
-                                        gfx::backGlyph(theme.text, 12.0f),
-                                        text("Grid", {.color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Bold}),
-                                    },
+                                    .children = maybeMirror({
+                                        rtl ? gfx::chevronRightGlyph(theme.text, 12.0f)
+                                            : gfx::backGlyph(theme.text, 12.0f),
+                                        makeDirText(i18n::tr("Grid"), {.color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Bold}, dir),
+                                    }, rtl),
                                 }),
                             }),
                             .on_tap = [this]() {
@@ -464,17 +501,17 @@ private:
                                 .color = theme.text,
                                 .font_size = 12.0f,
                                 .font_weight = FontWeight::Bold,
-                            }),
+                            }, TextAlign::Start, dir),
                         }),
                         text(counter, {.color = theme.disabled_text, .font_size = 11.0f}),
-                    },
+                    }, rtl),
                 }),
             });
         } else {
             leading = row({
                 .align_items = Align::Center,
                 .gap = 10.0f,
-                .children = {
+                .children = maybeMirror({
                     // Sidebar toggle — intentionally NO tooltip
                     gestureDetector({
                         .child = container({
@@ -485,16 +522,16 @@ private:
                             .align = Alignment::Center,
                             .width = 30_px,
                             .height = 28_px,
-                            .child = gfx::sidebarGlyph(show_sidebar_ ? theme.accent : theme.text, 15.0f),
+                            .child = gfx::sidebarGlyph(show_sidebar_ ? theme.accent : theme.text, 15.0f, rtl),
                         }),
                         .on_tap = [this]() { toggleSidebar(); },
                     }),
-                    text("Gallery", {
+                    makeDirText(i18n::tr("Gallery"), {
                         .color = theme.text,
                         .font_size = 14.0f,
                         .font_weight = FontWeight::Bold,
-                    }),
-                },
+                    }, dir),
+                }, rtl),
             });
         }
 
@@ -506,8 +543,8 @@ private:
             controls_cluster = row({
                 .align_items = Align::Center,
                 .gap = 7.0f,
-                .children = {
-                    circleBtn(gfx::minusGlyph(theme.text, 12.0f), "Zoom Out", [this]() {
+                .children = maybeMirror({
+                    circleBtn(gfx::minusGlyph(theme.text, 12.0f), i18n::tr("Zoom Out"), [this]() {
                         if (cubit_) cubit_->zoomBy(0.80f);
                     }),
                     gestureDetector({
@@ -521,56 +558,56 @@ private:
                                 .padding = StyleInsets::symmetric(0.0f, 10.0f),
                                 .child = text(zbuf, {.color = theme.text, .font_size = 11.5f, .font_weight = FontWeight::Bold}),
                             }),
-                            "Reset Zoom & Rotation (0)",
+                            i18n::tr("Reset Zoom & Rotation (0)"),
                             transparentTooltipStyle(theme)),
                         .on_tap = [this]() { if (cubit_) cubit_->resetTransform(); },
                     }),
-                    circleBtn(gfx::plusGlyph(theme.text, 12.0f), "Zoom In", [this]() {
+                    circleBtn(gfx::plusGlyph(theme.text, 12.0f), i18n::tr("Zoom In"), [this]() {
                         if (cubit_) cubit_->zoomBy(1.25f);
                     }),
-                    circleBtn(gfx::rotateRightGlyph(theme.text, 13.5f), "Rotate 90° (R)", [this]() {
+                    circleBtn(gfx::rotateRightGlyph(theme.text, 13.5f), i18n::tr("Rotate 90° (R)"), [this]() {
                         if (cubit_) cubit_->rotateRight();
                     }),
-                    circleBtn(gfx::flipHGlyph(st.flipped_h ? theme.accent : theme.text, 13.5f), "Flip Horizontal", [this]() {
+                    circleBtn(gfx::flipHGlyph(st.flipped_h ? theme.accent : theme.text, 13.5f), i18n::tr("Flip Horizontal"), [this]() {
                         if (cubit_) cubit_->toggleFlipH();
                     }, st.flipped_h),
                     circleBtn(gfx::heartGlyph(active_photo->is_favorite,
                                               active_photo->is_favorite ? 0xFFF43F5E : theme.text, 13.5f),
-                              "Toggle Favorite (F)", [this, path = active_photo->path]() {
+                              i18n::tr("Toggle Favorite (F)"), [this, path = active_photo->path]() {
                                   if (cubit_) cubit_->toggleFavoriteByPath(path);
                               }, active_photo->is_favorite, 0xFFF43F5E),
                     circleBtn(st.slideshow_active ? gfx::pauseGlyph(theme.accent, 12.0f)
                                                   : gfx::playGlyph(theme.text, 12.0f),
-                              "Slideshow (Space)", [this]() {
+                              i18n::tr("Slideshow (Space)"), [this]() {
                                   if (cubit_) cubit_->toggleSlideshow();
                               }, st.slideshow_active),
                     circleBtn(gfx::infoGlyph(st.show_info_panel ? theme.accent : theme.text, 13.5f),
-                              "Photo Details (I)", [this]() {
+                              i18n::tr("Photo Details (I)"), [this]() {
                                   if (cubit_) cubit_->toggleInfoPanel();
                               }, st.show_info_panel),
-                    circleBtn(gfx::trashGlyph(0xFFEF4444, 13.5f), "Delete Photo", [this]() {
+                    circleBtn(gfx::trashGlyph(0xFFEF4444, 13.5f), i18n::tr("Delete Photo"), [this]() {
                         setState([this]() { confirm_delete_ = !confirm_delete_; });
                     }, confirm_delete_, 0xFFEF4444),
-                },
+                }, rtl),
             });
         } else {
             controls_cluster = row({
                 .align_items = Align::Center,
                 .gap = 8.0f,
-                .children = {
+                .children = maybeMirror({
                     circleBtn(gfx::searchGlyph(search_open_ ? theme.accent : theme.text, 13.5f),
-                              "Search Photos (Ctrl+F)", [this]() { toggleSearch(); }, search_open_),
-                    circleBtn(gfx::minusGlyph(theme.text, 12.0f), "Smaller Thumbnails", [this, ts = st.thumb_size]() {
+                              i18n::tr("Search Photos (Ctrl+F)"), [this]() { toggleSearch(); }, search_open_),
+                    circleBtn(gfx::minusGlyph(theme.text, 12.0f), i18n::tr("Smaller Thumbnails"), [this, ts = st.thumb_size]() {
                         if (cubit_) cubit_->setThumbSize(ts - 22.0f);
                     }),
-                    circleBtn(gfx::plusGlyph(theme.text, 12.0f), "Larger Thumbnails", [this, ts = st.thumb_size]() {
+                    circleBtn(gfx::plusGlyph(theme.text, 12.0f), i18n::tr("Larger Thumbnails"), [this, ts = st.thumb_size]() {
                         if (cubit_) cubit_->setThumbSize(ts + 22.0f);
                     }),
-                    circleBtn(gfx::playGlyph(theme.text, 12.0f), "Start Slideshow (F5)", [this]() {
+                    circleBtn(gfx::playGlyph(theme.text, 12.0f), i18n::tr("Start Slideshow (F5)"), [this]() {
                         if (cubit_) cubit_->toggleSlideshow();
                     }),
                     circleBtn(gfx::refreshGlyph(st.is_scanning ? theme.accent : theme.text, 13.5f),
-                              "Rescan Library (Ctrl+R)", [this]() {
+                              i18n::tr("Rescan Library (Ctrl+R)"), [this]() {
                                   if (cubit_) cubit_->rescanLibrary();
                               }),
                     gestureDetector({
@@ -584,21 +621,21 @@ private:
                                 .child = row({
                                     .align_items = Align::Center,
                                     .gap = 5.0f,
-                                    .children = {
+                                    .children = maybeMirror({
                                         gfx::plusGlyph(0xFFFFFFFF, 11.0f),
-                                        text("Add Folder", {
+                                        makeDirText(i18n::tr("Add Folder"), {
                                             .color = 0xFFFFFFFF,
                                             .font_size = 11.5f,
                                             .font_weight = FontWeight::Bold,
-                                        }),
-                                    },
+                                        }, dir),
+                                    }, rtl),
                                 }),
                             }),
-                            "Import Photo Folder (Ctrl+Shift+O)",
+                            i18n::tr("Import Photo Folder (Ctrl+Shift+O)"),
                             transparentTooltipStyle(theme)),
                         .on_tap = [this]() { triggerAddFolder(); },
                     }),
-                },
+                }, rtl),
             });
         }
 
@@ -643,12 +680,12 @@ private:
                                      : buildGridView(st, filtered, theme);
 
         WidgetPtr sidebar_w = std::make_shared<SidebarSpringWidget>(
-            sidebar_pos_, 232.0f, buildAlbumsSidebar(st, theme));
+            sidebar_pos_, 232.0f, rtl, buildAlbumsSidebar(st, theme));
 
         WidgetPtr foreground = row({
             .width = StyleValue::percent(100.0f),
             .height = StyleValue::percent(100.0f),
-            .children = {sidebar_w, expanded({.child = main_content})},
+            .children = maybeMirror({sidebar_w, expanded({.child = main_content})}, rtl),
         });
 
         WidgetPtr body = Stack{
@@ -670,9 +707,10 @@ private:
         return windowFrame({
             .window = App::instance() ? &App::instance()->window() : nullptr,
             .content = body,
-            .titlebar_leading = leading,
+            .titlebar_leading = rtl ? nullptr : leading,
             .titlebar_title_widget = centered_bar,
-            .title = "Gallery",
+            .titlebar_trailing = rtl ? leading : nullptr,
+            .title = i18n::tr("Gallery"),
             .border_color = dark ? 0x26FFFFFFu : 0x20000000u,
             .background_color = theme.background,
             .titlebar_background_color = Colors::Transparent,
@@ -685,19 +723,24 @@ private:
     // ── Floating Island Albums Sidebar ──
 
     WidgetPtr buildAlbumsSidebar(const GalleryState& st, const ThemeData& theme) {
-        const bool dark = theme.is_dark;
-        const Color island_bg = dark ? 0x56101520 : 0xBCFFFFFF;
-        const Color island_bd = dark ? 0x1EFFFFFF : 0x1A000000;
+        const bool dark         = theme.is_dark;
+        const bool rtl          = i18n::is_rtl();
+        const TextDirection dir = i18n::text_direction();
+        const Color island_bg   = dark ? 0x56101520 : 0xBCFFFFFF;
+        const Color island_bd   = dark ? 0x1EFFFFFF : 0x1A000000;
 
         auto albums = st.albumNames();
         std::vector<WidgetPtr> rows;
         for (const auto& alb : albums) {
             const bool active = (st.selected_album == alb);
             size_t count = 0;
+            std::string display_alb = alb;
             if (alb == "All Photos") {
                 count = st.photos.size();
+                display_alb = i18n::tr("All Photos");
             } else if (alb == "Favorites") {
                 for (const auto& p : st.photos) if (p.is_favorite) count++;
+                display_alb = i18n::tr("Favorites");
             } else {
                 for (const auto& p : st.photos) if (p.folder_name == alb) count++;
             }
@@ -709,11 +752,13 @@ private:
                     .border_radius = BorderRadius::circular(10.0f),
                     .border = Border(active ? theme_colors::withAlpha(ac, 0.42f) : Colors::Transparent, 1.0f),
                     .width = StyleValue::percent(100.0f),
-                    .padding = StyleInsets::only(7.0f, 10.0f, 7.0f, 6.0f),
+                    .padding = rtl
+                        ? StyleInsets::only(7.0f, 6.0f, 7.0f, 10.0f)
+                        : StyleInsets::only(7.0f, 10.0f, 7.0f, 6.0f),
                     .child = row({
                         .align_items = Align::Center,
                         .gap = 8.0f,
-                        .children = {
+                        .children = maybeMirror({
                             container({
                                 .color = active ? ac : Colors::Transparent,
                                 .border_radius = BorderRadius::circular(2.0f),
@@ -721,11 +766,11 @@ private:
                                 .height = 20_px,
                             }),
                             expanded({
-                                .child = makeEllipsisText(alb, {
+                                .child = makeEllipsisText(display_alb, {
                                     .color = theme.text,
                                     .font_size = 12.5f,
                                     .font_weight = active ? FontWeight::Bold : FontWeight::Medium,
-                                }),
+                                }, TextAlign::Start, dir),
                             }),
                             container({
                                 .color = dark ? 0x14FFFFFF : 0x0C000000,
@@ -737,7 +782,7 @@ private:
                                     .font_weight = FontWeight::Bold,
                                 }),
                             }),
-                        },
+                        }, rtl),
                     }),
                 }),
                 .on_tap = [this, alb]() {
@@ -749,7 +794,9 @@ private:
         return container({
             .width = StyleValue::point(232.0f),
             .height = StyleValue::percent(100.0f),
-            .padding = StyleInsets::only(4.0f, 4.0f, 12.0f, 10.0f),
+            .padding = rtl
+                ? StyleInsets::only(4.0f, 10.0f, 12.0f, 4.0f)
+                : StyleInsets::only(4.0f, 4.0f, 12.0f, 10.0f),
             .child = container({
                 .color = island_bg,
                 .border_radius = BorderRadius::circular(16.0f),
@@ -763,10 +810,14 @@ private:
                     .width = StyleValue::percent(100.0f),
                     .height = StyleValue::percent(100.0f),
                     .children = {
-                        text("ALBUMS", {
-                            .color = theme.disabled_text,
-                            .font_size = 10.5f,
-                            .font_weight = FontWeight::Bold,
+                        container({
+                            .align = rtl ? Alignment::CenterRight : Alignment::CenterLeft,
+                            .width = StyleValue::percent(100.0f),
+                            .child = makeDirText(i18n::tr("ALBUMS"), {
+                                .color = theme.disabled_text,
+                                .font_size = 10.5f,
+                                .font_weight = FontWeight::Bold,
+                            }, dir),
                         }),
                         expanded({
                             .child = scrollView({
@@ -777,9 +828,13 @@ private:
                                 }),
                             }),
                         }),
-                        text(st.status_message, {
-                            .color = theme.disabled_text,
-                            .font_size = 10.5f,
+                        container({
+                            .align = rtl ? Alignment::CenterRight : Alignment::CenterLeft,
+                            .width = StyleValue::percent(100.0f),
+                            .child = makeDirText(st.status_message, {
+                                .color = theme.disabled_text,
+                                .font_size = 10.5f,
+                            }, dir),
                         }),
                     },
                 }),
@@ -791,16 +846,18 @@ private:
 
     WidgetPtr buildGridView(const GalleryState& st, const std::vector<size_t>& filtered,
                             const ThemeData& theme) {
-        const bool dark = theme.is_dark;
-        const Color card_bg = dark ? 0x48101520 : 0xB8FFFFFF;
-        const Color card_bd = dark ? 0x1EFFFFFF : 0x18000000;
+        const bool dark         = theme.is_dark;
+        const bool rtl          = i18n::is_rtl();
+        const TextDirection dir = i18n::text_direction();
+        const Color card_bg     = dark ? 0x48101520 : 0xB8FFFFFF;
+        const Color card_bd     = dark ? 0x1EFFFFFF : 0x18000000;
 
         std::vector<WidgetPtr> items;
 
         if (search_open_) {
             const bool blink = std::fmod(anim_time_, 1.0) < 0.55;
             std::string q_disp = st.search_query.empty()
-                                     ? "Type to filter photos by name or folder..."
+                                     ? i18n::tr("Type to filter photos by name or folder...")
                                      : (st.search_query + (blink ? "|" : ""));
             items.push_back(container({
                 .color = card_bg,
@@ -812,19 +869,19 @@ private:
                     .align_items = Align::Center,
                     .gap = 8.0f,
                     .width = StyleValue::percent(100.0f),
-                    .children = {
+                    .children = maybeMirror({
                         gfx::searchGlyph(theme.accent, 14.0f),
                         expanded({
                             .child = makeEllipsisText(q_disp, {
                                 .color = st.search_query.empty() ? theme.disabled_text : theme.text,
                                 .font_size = 12.5f,
-                            }),
+                            }, TextAlign::Start, dir),
                         }),
-                        text(std::to_string(filtered.size()) + " items", {
+                        makeDirText(i18n::tr("{count} items", {{"count", std::to_string(filtered.size())}}), {
                             .color = theme.disabled_text,
                             .font_size = 11.0f,
-                        }),
-                    },
+                        }, dir),
+                    }, rtl),
                 }),
             }));
         }
@@ -841,15 +898,15 @@ private:
                     .align_items = Align::Center,
                     .gap = 10.0f,
                     .children = {
-                        text(st.is_scanning ? "Scanning Photo Library..." : "No Photos Found", {
+                        makeDirText(st.is_scanning ? i18n::tr("Scanning Photo Library...") : i18n::tr("No Photos Found"), {
                             .color = theme.text,
                             .font_size = 18.0f,
                             .font_weight = FontWeight::Bold,
-                        }),
-                        text("Click Add Folder above to browse images from any directory.", {
+                        }, dir, TextAlign::Center),
+                        makeDirText(i18n::tr("Click Add Folder above to browse images from any directory."), {
                             .color = theme.disabled_text,
                             .font_size = 12.5f,
-                        }),
+                        }, dir, TextAlign::Center),
                     },
                 }),
             }));
@@ -920,6 +977,7 @@ private:
             }
 
             items.push_back(wrap({
+                .direction = rtl ? Direction::RTL : Direction::LTR,
                 .gap = 12.0f,
                 .width = StyleValue::percent(100.0f),
                 .children = std::move(cards),
@@ -929,7 +987,9 @@ private:
         return scrollView({
             .child = container({
                 .width = StyleValue::percent(100.0f),
-                .padding = StyleInsets::only(6.0f, 16.0f, 22.0f, 12.0f),
+                .padding = rtl
+                    ? StyleInsets::only(6.0f, 12.0f, 22.0f, 16.0f)
+                    : StyleInsets::only(6.0f, 16.0f, 22.0f, 12.0f),
                 .child = column({
                     .gap = 12.0f,
                     .width = StyleValue::percent(100.0f),
@@ -943,9 +1003,11 @@ private:
 
     WidgetPtr buildLightboxView(const GalleryState& st, const std::vector<size_t>& filtered,
                                 int active_vidx, const PhotoItem& photo, const ThemeData& theme) {
-        const bool dark = theme.is_dark;
-        const Color card_bg = dark ? 0x88101520 : 0xD8FFFFFF;
-        const Color card_bd = dark ? 0x24FFFFFF : 0x1A000000;
+        const bool dark         = theme.is_dark;
+        const bool rtl          = i18n::is_rtl();
+        const TextDirection dir = i18n::text_direction();
+        const Color card_bg     = dark ? 0x88101520 : 0xD8FFFFFF;
+        const Color card_bd     = dark ? 0x24FFFFFF : 0x1A000000;
 
         // Interactive GPU viewport (wheel zoom, drag pan, double-tap zoom)
         GestureDetectorProps vp_gp;
@@ -982,11 +1044,14 @@ private:
                         .height = 40_px,
                         .child = gfx::backGlyph(theme.text, 16.0f),
                     }),
-                    .on_tap = [this]() {
+                    .on_tap = [this, rtl]() {
                         photo_anim_dir_ = -1.0f;
                         photo_anim_p_   = 0.0f;
                         confirm_delete_ = false;
-                        if (cubit_) cubit_->prevPhoto();
+                        if (cubit_) {
+                            if (rtl) cubit_->nextPhoto();
+                            else     cubit_->prevPhoto();
+                        }
                     },
                 }),
                 .top = StyleValue::percent(46.0f),
@@ -1004,11 +1069,14 @@ private:
                         .height = 40_px,
                         .child = gfx::chevronRightGlyph(theme.text, 16.0f),
                     }),
-                    .on_tap = [this]() {
+                    .on_tap = [this, rtl]() {
                         photo_anim_dir_ = 1.0f;
                         photo_anim_p_   = 0.0f;
                         confirm_delete_ = false;
-                        if (cubit_) cubit_->nextPhoto();
+                        if (cubit_) {
+                            if (rtl) cubit_->prevPhoto();
+                            else     cubit_->nextPhoto();
+                        }
                     },
                 }),
                 .top = StyleValue::percent(46.0f),
@@ -1018,89 +1086,95 @@ private:
 
         // Inline Delete Confirmation Banner
         if (confirm_delete_) {
-            stage_layers.push_back(positioned({
-                .child = container({
-                    .color = card_bg,
-                    .border_radius = BorderRadius::circular(12.0f),
-                    .border = Border(0x88EF4444, 1.0f),
-                    .padding = StyleInsets::symmetric(8.0f, 14.0f),
-                    .child = row({
-                        .align_items = Align::Center,
-                        .gap = 10.0f,
-                        .children = {
-                            text("Delete this photo permanently?", {.color = 0xFFEF4444, .font_size = 12.0f, .font_weight = FontWeight::Bold}),
-                            gestureDetector({
-                                .child = container({
-                                    .color = 0xFFEF4444,
-                                    .border_radius = BorderRadius::circular(8.0f),
-                                    .padding = StyleInsets::symmetric(4.0f, 10.0f),
-                                    .child = text("Delete", {.color = 0xFFFFFFFF, .font_size = 11.5f, .font_weight = FontWeight::Bold}),
-                                }),
-                                .on_tap = [this, path = photo.path]() {
-                                    confirm_delete_ = false;
-                                    if (cubit_) cubit_->deletePhotoByPath(path);
-                                },
+            PositionedProps del_pos;
+            del_pos.child = container({
+                .color = card_bg,
+                .border_radius = BorderRadius::circular(12.0f),
+                .border = Border(0x88EF4444, 1.0f),
+                .padding = StyleInsets::symmetric(8.0f, 14.0f),
+                .child = row({
+                    .align_items = Align::Center,
+                    .gap = 10.0f,
+                    .children = maybeMirror({
+                        makeDirText(i18n::tr("Delete this photo permanently?"), {.color = 0xFFEF4444, .font_size = 12.0f, .font_weight = FontWeight::Bold}, dir),
+                        gestureDetector({
+                            .child = container({
+                                .color = 0xFFEF4444,
+                                .border_radius = BorderRadius::circular(8.0f),
+                                .padding = StyleInsets::symmetric(4.0f, 10.0f),
+                                .child = makeDirText(i18n::tr("Delete"), {.color = 0xFFFFFFFF, .font_size = 11.5f, .font_weight = FontWeight::Bold}, dir),
                             }),
-                            gestureDetector({
-                                .child = container({
-                                    .color = dark ? 0x1AFFFFFF : 0x10000000,
-                                    .border_radius = BorderRadius::circular(8.0f),
-                                    .padding = StyleInsets::symmetric(4.0f, 10.0f),
-                                    .child = text("Cancel", {.color = theme.text, .font_size = 11.5f}),
-                                }),
-                                .on_tap = [this]() { setState([this]() { confirm_delete_ = false; }); },
+                            .on_tap = [this, path = photo.path]() {
+                                confirm_delete_ = false;
+                                if (cubit_) cubit_->deletePhotoByPath(path);
+                            },
+                        }),
+                        gestureDetector({
+                            .child = container({
+                                .color = dark ? 0x1AFFFFFF : 0x10000000,
+                                .border_radius = BorderRadius::circular(8.0f),
+                                .padding = StyleInsets::symmetric(4.0f, 10.0f),
+                                .child = makeDirText(i18n::tr("Cancel"), {.color = theme.text, .font_size = 11.5f}, dir),
                             }),
-                        },
-                    }),
+                            .on_tap = [this]() { setState([this]() { confirm_delete_ = false; }); },
+                        }),
+                    }, rtl),
                 }),
-                .top = 12_px,
-                .right = 18_px,
-            }));
+            });
+            del_pos.top = 12_px;
+            if (rtl) del_pos.left  = 18_px;
+            else     del_pos.right = 18_px;
+            stage_layers.push_back(positioned(std::move(del_pos)));
         }
 
         // Optional Photo Info Glass Card
         if (st.show_info_panel) {
             std::string dims = (photo.width > 0 && photo.height > 0)
                                    ? (std::to_string(photo.width) + " × " + std::to_string(photo.height) + " px")
-                                   : "Unknown";
-            auto infoRow = [&](const char* k, const std::string& v) -> WidgetPtr {
+                                   : i18n::tr("Unknown");
+            auto infoRow = [&](const std::string& k, const std::string& v) -> WidgetPtr {
                 return row({
                     .justify_content = Justify::SpaceBetween,
                     .gap = 10.0f,
                     .width = StyleValue::percent(100.0f),
-                    .children = {
-                        text(k, {.color = theme.disabled_text, .font_size = 11.0f}),
+                    .children = maybeMirror({
+                        makeDirText(k, {.color = theme.disabled_text, .font_size = 11.0f}, dir),
                         expanded({
-                            .child = makeEllipsisText(v, {.color = theme.text, .font_size = 11.0f, .font_weight = FontWeight::Medium}, TextAlign::End),
+                            .child = makeEllipsisText(v, {.color = theme.text, .font_size = 11.0f, .font_weight = FontWeight::Medium}, TextAlign::End, dir),
                         }),
-                    },
+                    }, rtl),
                 });
             };
-            stage_layers.push_back(positioned({
-                .child = container({
-                    .color = card_bg,
-                    .border_radius = BorderRadius::circular(14.0f),
-                    .border = Border(card_bd, 1.0f),
-                    .width = 270_px,
-                    .padding = StyleInsets::symmetric(12.0f, 14.0f),
-                    .child = column({
-                        .gap = 6.0f,
-                        .width = StyleValue::percent(100.0f),
-                        .children = {
-                            text("PHOTO DETAILS", {.color = theme.disabled_text, .font_size = 10.0f, .font_weight = FontWeight::Bold}),
-                            infoRow("Title", photo.title),
-                            infoRow("Dimensions", dims),
-                            infoRow("Format", photo.extension),
-                            infoRow("Size", photo.file_size),
-                            infoRow("Modified", photo.modified_date),
-                            infoRow("Album", photo.folder_name),
-                            infoRow("Path", photo.path),
-                        },
-                    }),
+            PositionedProps info_pos;
+            info_pos.child = container({
+                .color = card_bg,
+                .border_radius = BorderRadius::circular(14.0f),
+                .border = Border(card_bd, 1.0f),
+                .width = 270_px,
+                .padding = StyleInsets::symmetric(12.0f, 14.0f),
+                .child = column({
+                    .gap = 6.0f,
+                    .width = StyleValue::percent(100.0f),
+                    .children = {
+                        container({
+                            .align = rtl ? Alignment::CenterRight : Alignment::CenterLeft,
+                            .width = StyleValue::percent(100.0f),
+                            .child = makeDirText(i18n::tr("PHOTO DETAILS"), {.color = theme.disabled_text, .font_size = 10.0f, .font_weight = FontWeight::Bold}, dir),
+                        }),
+                        infoRow(i18n::tr("Title"), photo.title),
+                        infoRow(i18n::tr("Dimensions"), dims),
+                        infoRow(i18n::tr("Format"), photo.extension),
+                        infoRow(i18n::tr("Size"), photo.file_size),
+                        infoRow(i18n::tr("Modified"), photo.modified_date),
+                        infoRow(i18n::tr("Album"), photo.folder_name),
+                        infoRow(i18n::tr("Path"), photo.path),
+                    },
                 }),
-                .right = 18_px,
-                .bottom = 14_px,
-            }));
+            });
+            info_pos.bottom = 14_px;
+            if (rtl) info_pos.left  = 18_px;
+            else     info_pos.right = 18_px;
+            stage_layers.push_back(positioned(std::move(info_pos)));
         }
 
         WidgetPtr stage = expanded({
@@ -1145,7 +1219,7 @@ private:
                 .child = row({
                     .align_items = Align::Center,
                     .gap = 6.0f,
-                    .children = std::move(strip_thumbs),
+                    .children = maybeMirror(std::move(strip_thumbs), rtl),
                 }),
             }),
         });
@@ -1165,6 +1239,7 @@ private:
         s.slideshow    = cubit_ ? cubit_->state().slideshow_active : false;
         s.show_info    = cubit_ ? cubit_->state().show_info_panel : false;
         s.theme_mode   = theme_mode_;
+        s.locale_tag   = i18n::current_tag();
         return s;
     }
 
@@ -1236,9 +1311,10 @@ private:
     GalleryCubit* cubit_ = nullptr;
     std::chrono::steady_clock::time_point last_tick_{};
     double anim_time_ = 0.0;
-    SlotId key_slot_  = 0;
-    SlotId text_slot_ = 0;
-    size_t frame_cb_  = 0;
+    SlotId key_slot_    = 0;
+    SlotId text_slot_   = 0;
+    SlotId locale_slot_ = 0;
+    size_t frame_cb_    = 0;
 
     // Sidebar spring
     bool  show_sidebar_ = true;

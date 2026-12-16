@@ -1,0 +1,199 @@
+# VAXP Gallery — Romanian Translation (ro_RO)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galerie"
+
+msgid "Grid"
+msgstr "Grilă"
+
+msgid "Add Folder"
+msgstr "Adaugă dosar"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBUME"
+
+msgid "All Photos"
+msgstr "Toate fotografiile"
+
+msgid "Favorites"
+msgstr "Favorite"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Se scanează biblioteca foto..."
+
+msgid "Importing photos..."
+msgstr "Se importă fotografiile..."
+
+msgid "{count} photos ready"
+msgstr "{count} fotografii gata"
+
+msgid "Photo removed"
+msgstr "Fotografie eliminată"
+
+msgid "Loading full-resolution image..."
+msgstr "Se încarcă imaginea la rezoluție completă..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Tastați pentru a filtra fotografiile după nume sau dosar..."
+
+msgid "{count} items"
+msgstr "{count} elemente"
+
+msgid "Scanning Photo Library..."
+msgstr "Se scanează biblioteca foto..."
+
+msgid "No Photos Found"
+msgstr "Nu s-au găsit fotografii"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Faceți clic pe Adaugă dosar mai sus pentru a răsfoi imagini din orice director."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Micșorează"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Resetează zoomul și rotația (0)"
+
+msgid "Zoom In"
+msgstr "Mărește"
+
+msgid "Rotate 90° (R)"
+msgstr "Rotește cu 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Oglindește orizontal"
+
+msgid "Toggle Favorite (F)"
+msgstr "Comută favorit (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Prezentare (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Detalii fotografie (I)"
+
+msgid "Delete Photo"
+msgstr "Șterge fotografia"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Caută fotografii (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Miniaturi mai mici"
+
+msgid "Larger Thumbnails"
+msgstr "Miniaturi mai mari"
+
+msgid "Start Slideshow (F5)"
+msgstr "Pornește prezentarea (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Rescanează biblioteca (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Importă dosar foto (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Ștergeți această fotografie definitiv?"
+
+msgid "Delete"
+msgstr "Șterge"
+
+msgid "Cancel"
+msgstr "Anulează"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "DETALII FOTOGRAFIE"
+
+msgid "Unknown"
+msgstr "Necunoscut"
+
+msgid "Title"
+msgstr "Titlu"
+
+msgid "Dimensions"
+msgstr "Dimensiuni"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Size"
+msgstr "Dimensiune"
+
+msgid "Modified"
+msgstr "Modificat"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Path"
+msgstr "Cale"
+
+# File Dialogs
+msgid "Images"
+msgstr "Imagini"
+
+msgid "All Files"
+msgstr "Toate fișierele"
+
+msgid "Add Photo Folder"
+msgstr "Adaugă dosar foto"
+
+msgid "Open Photos"
+msgstr "Deschide fotografii"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Fișier"
+
+msgid "_Open Photos..."
+msgstr "_Deschide fotografii..."
+
+msgid "Add _Folder..."
+msgstr "Adaugă _dosar..."
+
+msgid "_Refresh Library"
+msgstr "_Reîmprospătează biblioteca"
+
+msgid "_Quit"
+msgstr "_Ieșire"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Vizualizare"
+
+msgid "Show _Sidebar"
+msgstr "Afișează _bara laterală"
+
+msgid "_Slideshow"
+msgstr "_Prezentare"
+
+msgid "Photo _Info"
+msgstr "_Informații fotografie"
+
+msgid "Theme: System"
+msgstr "Temă: Sistem"
+
+msgid "Theme: Light"
+msgstr "Temă: Luminoasă"
+
+msgid "Theme: Dark"
+msgstr "Temă: Întunecată"
+
+msgid "Theme: Live"
+msgstr "Temă: Dinamică"

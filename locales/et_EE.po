@@ -1,0 +1,199 @@
+# VAXP Gallery — Estonian Translation (et_EE)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: et_EE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galerii"
+
+msgid "Grid"
+msgstr "Ruudustik"
+
+msgid "Add Folder"
+msgstr "Lisa kaust"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBUMID"
+
+msgid "All Photos"
+msgstr "Kõik fotod"
+
+msgid "Favorites"
+msgstr "Lemmikud"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Fototeegi skannimine..."
+
+msgid "Importing photos..."
+msgstr "Fotode importimine..."
+
+msgid "{count} photos ready"
+msgstr "{count} fotot valmis"
+
+msgid "Photo removed"
+msgstr "Foto eemaldatud"
+
+msgid "Loading full-resolution image..."
+msgstr "Täislahutusega pildi laadimine..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Sisesta nimi või kaust fotode filtreerimiseks..."
+
+msgid "{count} items"
+msgstr "{count} üksust"
+
+msgid "Scanning Photo Library..."
+msgstr "Fototeegi skannimine..."
+
+msgid "No Photos Found"
+msgstr "Fotosid ei leitud"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Klõpsa ülal „Lisa kaust“, et sirvida pilte mis tahes kataloogist."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Suumi välja"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Lähtesta suum ja pööramine (0)"
+
+msgid "Zoom In"
+msgstr "Suumi sisse"
+
+msgid "Rotate 90° (R)"
+msgstr "Pööra 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Peegelda horisontaalselt"
+
+msgid "Toggle Favorite (F)"
+msgstr "Lülita lemmikuks (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Slaidiseanss (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Foto üksikasjad (I)"
+
+msgid "Delete Photo"
+msgstr "Kustuta foto"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Otsi fotosid (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Väiksemad pisipildid"
+
+msgid "Larger Thumbnails"
+msgstr "Suuremad pisipildid"
+
+msgid "Start Slideshow (F5)"
+msgstr "Alusta slaidiseanssi (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Skanni teek uuesti (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Impordi fotokaust (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Kas kustutada see foto jäädavalt?"
+
+msgid "Delete"
+msgstr "Kustuta"
+
+msgid "Cancel"
+msgstr "Loobu"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "FOTO ÜKSIKASJAD"
+
+msgid "Unknown"
+msgstr "Teadmata"
+
+msgid "Title"
+msgstr "Pealkiri"
+
+msgid "Dimensions"
+msgstr "Mõõtmed"
+
+msgid "Format"
+msgstr "Vorming"
+
+msgid "Size"
+msgstr "Suurus"
+
+msgid "Modified"
+msgstr "Muudetud"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Path"
+msgstr "Asukoht"
+
+# File Dialogs
+msgid "Images"
+msgstr "Pildid"
+
+msgid "All Files"
+msgstr "Kõik failid"
+
+msgid "Add Photo Folder"
+msgstr "Lisa fotokaust"
+
+msgid "Open Photos"
+msgstr "Ava fotod"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Fail"
+
+msgid "_Open Photos..."
+msgstr "_Ava fotod..."
+
+msgid "Add _Folder..."
+msgstr "Lisa _kaust..."
+
+msgid "_Refresh Library"
+msgstr "_Värskenda teeki"
+
+msgid "_Quit"
+msgstr "_Välju"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Vaade"
+
+msgid "Show _Sidebar"
+msgstr "Kuva _külgriba"
+
+msgid "_Slideshow"
+msgstr "_Slaidiseanss"
+
+msgid "Photo _Info"
+msgstr "Foto _teave"
+
+msgid "Theme: System"
+msgstr "Teema: Süsteem"
+
+msgid "Theme: Light"
+msgstr "Teema: Hele"
+
+msgid "Theme: Dark"
+msgstr "Teema: Tume"
+
+msgid "Theme: Live"
+msgstr "Teema: Reaalajas"

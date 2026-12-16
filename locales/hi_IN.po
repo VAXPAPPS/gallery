@@ -1,0 +1,199 @@
+# VAXP Gallery — Hindi Translation (hi_IN)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "गैलरी"
+
+msgid "Grid"
+msgstr "ग्रिड"
+
+msgid "Add Folder"
+msgstr "फ़ोल्डर जोड़ें"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "एल्बम"
+
+msgid "All Photos"
+msgstr "सभी फ़ोटो"
+
+msgid "Favorites"
+msgstr "पसंदीदा"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "फ़ोटो लाइब्रेरी स्कैन की जा रही है..."
+
+msgid "Importing photos..."
+msgstr "फ़ोटो आयात की जा रही हैं..."
+
+msgid "{count} photos ready"
+msgstr "{count} फ़ोटो तैयार"
+
+msgid "Photo removed"
+msgstr "फ़ोटो हटाई गई"
+
+msgid "Loading full-resolution image..."
+msgstr "पूर्ण-रिज़ॉल्यूशन छवि लोड हो रही है..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "नाम या फ़ोल्डर के अनुसार फ़ोटो फ़िल्टर करने के लिए टाइप करें..."
+
+msgid "{count} items"
+msgstr "{count} आइटम"
+
+msgid "Scanning Photo Library..."
+msgstr "फ़ोटो लाइब्रेरी स्कैन की जा रही है..."
+
+msgid "No Photos Found"
+msgstr "कोई फ़ोटो नहीं मिली"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "किसी भी निर्देशिका से छवियाँ ब्राउज़ करने के लिए ऊपर 'फ़ोल्डर जोड़ें' पर क्लिक करें।"
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "ज़ूम आउट"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "ज़ूम और घुमाव रीसेट करें (0)"
+
+msgid "Zoom In"
+msgstr "ज़ूम इन"
+
+msgid "Rotate 90° (R)"
+msgstr "90° घुमाएँ (R)"
+
+msgid "Flip Horizontal"
+msgstr "क्षैतिज पलटें"
+
+msgid "Toggle Favorite (F)"
+msgstr "पसंदीदा टॉगल करें (F)"
+
+msgid "Slideshow (Space)"
+msgstr "स्लाइडशो (Space)"
+
+msgid "Photo Details (I)"
+msgstr "फ़ोटो विवरण (I)"
+
+msgid "Delete Photo"
+msgstr "फ़ोटो हटाएँ"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "फ़ोटो खोजें (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "छोटे थंबनेल"
+
+msgid "Larger Thumbnails"
+msgstr "बड़े थंबनेल"
+
+msgid "Start Slideshow (F5)"
+msgstr "स्लाइडशो शुरू करें (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "लाइब्रेरी फिर से स्कैन करें (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "फ़ोटो फ़ोल्डर आयात करें (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "क्या इस फ़ोटो को स्थायी रूप से हटाएँ?"
+
+msgid "Delete"
+msgstr "हटाएँ"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "फ़ोटो विवरण"
+
+msgid "Unknown"
+msgstr "अज्ञात"
+
+msgid "Title"
+msgstr "शीर्षक"
+
+msgid "Dimensions"
+msgstr "आयाम"
+
+msgid "Format"
+msgstr "फ़ॉर्मैट"
+
+msgid "Size"
+msgstr "आकार"
+
+msgid "Modified"
+msgstr "संशोधित"
+
+msgid "Album"
+msgstr "एल्बम"
+
+msgid "Path"
+msgstr "पथ"
+
+# File Dialogs
+msgid "Images"
+msgstr "छवियाँ"
+
+msgid "All Files"
+msgstr "सभी फ़ाइलें"
+
+msgid "Add Photo Folder"
+msgstr "फ़ोटो फ़ोल्डर जोड़ें"
+
+msgid "Open Photos"
+msgstr "फ़ोटो खोलें"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_फ़ाइल"
+
+msgid "_Open Photos..."
+msgstr "_फ़ोटो खोलें..."
+
+msgid "Add _Folder..."
+msgstr "_फ़ोल्डर जोड़ें..."
+
+msgid "_Refresh Library"
+msgstr "_लाइब्रेरी रीफ़्रेश करें"
+
+msgid "_Quit"
+msgstr "_बंद करें"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_दृश्य"
+
+msgid "Show _Sidebar"
+msgstr "_साइडबार दिखाएँ"
+
+msgid "_Slideshow"
+msgstr "_स्लाइडशो"
+
+msgid "Photo _Info"
+msgstr "फ़ोटो _जानकारी"
+
+msgid "Theme: System"
+msgstr "थीम: सिस्टम"
+
+msgid "Theme: Light"
+msgstr "थीम: हल्का"
+
+msgid "Theme: Dark"
+msgstr "थीम: गहरा"
+
+msgid "Theme: Live"
+msgstr "थीम: लाइव"

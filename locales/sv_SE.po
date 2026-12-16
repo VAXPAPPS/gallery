@@ -1,0 +1,199 @@
+# VAXP Gallery — Swedish Translation (sv_SE)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galleri"
+
+msgid "Grid"
+msgstr "Rutnät"
+
+msgid "Add Folder"
+msgstr "Lägg till mapp"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBUM"
+
+msgid "All Photos"
+msgstr "Alla foton"
+
+msgid "Favorites"
+msgstr "Favoriter"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Skannar fotobibliotek..."
+
+msgid "Importing photos..."
+msgstr "Importerar foton..."
+
+msgid "{count} photos ready"
+msgstr "{count} foton redo"
+
+msgid "Photo removed"
+msgstr "Foto borttaget"
+
+msgid "Loading full-resolution image..."
+msgstr "Läser in bild i full upplösning..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Skriv för att filtrera foton efter namn eller mapp..."
+
+msgid "{count} items"
+msgstr "{count} objekt"
+
+msgid "Scanning Photo Library..."
+msgstr "Skannar fotobibliotek..."
+
+msgid "No Photos Found"
+msgstr "Inga foton hittades"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Klicka på Lägg till mapp ovan för att bläddra bland bilder från valfri katalog."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Zooma ut"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Återställ zoom och rotation (0)"
+
+msgid "Zoom In"
+msgstr "Zooma in"
+
+msgid "Rotate 90° (R)"
+msgstr "Rotera 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Vänd vågrätt"
+
+msgid "Toggle Favorite (F)"
+msgstr "Växla favorit (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Bildspel (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Fotodetaljer (I)"
+
+msgid "Delete Photo"
+msgstr "Ta bort foto"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Sök foton (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Mindre miniatyrer"
+
+msgid "Larger Thumbnails"
+msgstr "Större miniatyrer"
+
+msgid "Start Slideshow (F5)"
+msgstr "Starta bildspel (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Skanna om biblioteket (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Importera fotomapp (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Vill du ta bort det här fotot permanent?"
+
+msgid "Delete"
+msgstr "Ta bort"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "FOTODETALJER"
+
+msgid "Unknown"
+msgstr "Okänd"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Dimensions"
+msgstr "Dimensioner"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Size"
+msgstr "Storlek"
+
+msgid "Modified"
+msgstr "Ändrad"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Path"
+msgstr "Sökväg"
+
+# File Dialogs
+msgid "Images"
+msgstr "Bilder"
+
+msgid "All Files"
+msgstr "Alla filer"
+
+msgid "Add Photo Folder"
+msgstr "Lägg till fotomapp"
+
+msgid "Open Photos"
+msgstr "Öppna foton"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Arkiv"
+
+msgid "_Open Photos..."
+msgstr "_Öppna foton..."
+
+msgid "Add _Folder..."
+msgstr "Lägg till _mapp..."
+
+msgid "_Refresh Library"
+msgstr "_Uppdatera bibliotek"
+
+msgid "_Quit"
+msgstr "_Avsluta"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Visa"
+
+msgid "Show _Sidebar"
+msgstr "Visa _sidofält"
+
+msgid "_Slideshow"
+msgstr "_Bildspel"
+
+msgid "Photo _Info"
+msgstr "Foto_information"
+
+msgid "Theme: System"
+msgstr "Tema: System"
+
+msgid "Theme: Light"
+msgstr "Tema: Ljust"
+
+msgid "Theme: Dark"
+msgstr "Tema: Mörkt"
+
+msgid "Theme: Live"
+msgstr "Tema: Live"

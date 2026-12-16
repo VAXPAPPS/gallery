@@ -1,0 +1,199 @@
+# VAXP Gallery — Czech Translation (cs_CZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galerie"
+
+msgid "Grid"
+msgstr "Mřížka"
+
+msgid "Add Folder"
+msgstr "Přidat složku"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBA"
+
+msgid "All Photos"
+msgstr "Všechny fotografie"
+
+msgid "Favorites"
+msgstr "Oblíbené"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Prohledávání knihovny fotografií..."
+
+msgid "Importing photos..."
+msgstr "Importování fotografií..."
+
+msgid "{count} photos ready"
+msgstr "{count} fotografií připraveno"
+
+msgid "Photo removed"
+msgstr "Fotografie odstraněna"
+
+msgid "Loading full-resolution image..."
+msgstr "Načítání obrázku v plném rozlišení..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Pište pro filtrování fotografií podle názvu nebo složky..."
+
+msgid "{count} items"
+msgstr "{count} položek"
+
+msgid "Scanning Photo Library..."
+msgstr "Prohledávání knihovny fotografií..."
+
+msgid "No Photos Found"
+msgstr "Nebyly nalezeny žádné fotografie"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Klikněte na Přidat složku výše pro procházení obrázků z libovolného adresáře."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Oddálit"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Obnovit přiblížení a otočení (0)"
+
+msgid "Zoom In"
+msgstr "Přiblížit"
+
+msgid "Rotate 90° (R)"
+msgstr "Otočit o 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Převrátit vodorovně"
+
+msgid "Toggle Favorite (F)"
+msgstr "Přepnout oblíbené (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Prezentace (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Podrobnosti fotografie (I)"
+
+msgid "Delete Photo"
+msgstr "Smazat fotografii"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Hledat fotografie (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Menší miniatury"
+
+msgid "Larger Thumbnails"
+msgstr "Větší miniatury"
+
+msgid "Start Slideshow (F5)"
+msgstr "Spustit prezentaci (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Znovu prohledat knihovnu (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Importovat složku s fotografiemi (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Smazat tuto fotografii trvale?"
+
+msgid "Delete"
+msgstr "Smazat"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "PODROBNOSTI FOTOGRAFIE"
+
+msgid "Unknown"
+msgstr "Neznámé"
+
+msgid "Title"
+msgstr "Název"
+
+msgid "Dimensions"
+msgstr "Rozměry"
+
+msgid "Format"
+msgstr "Formát"
+
+msgid "Size"
+msgstr "Velikost"
+
+msgid "Modified"
+msgstr "Změněno"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Path"
+msgstr "Cesta"
+
+# File Dialogs
+msgid "Images"
+msgstr "Obrázky"
+
+msgid "All Files"
+msgstr "Všechny soubory"
+
+msgid "Add Photo Folder"
+msgstr "Přidat složku s fotografiemi"
+
+msgid "Open Photos"
+msgstr "Otevřít fotografie"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Soubor"
+
+msgid "_Open Photos..."
+msgstr "_Otevřít fotografie..."
+
+msgid "Add _Folder..."
+msgstr "Přidat _složku..."
+
+msgid "_Refresh Library"
+msgstr "_Obnovit knihovnu"
+
+msgid "_Quit"
+msgstr "_Ukončit"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Zobrazení"
+
+msgid "Show _Sidebar"
+msgstr "Zobrazit _postranní panel"
+
+msgid "_Slideshow"
+msgstr "_Prezentace"
+
+msgid "Photo _Info"
+msgstr "_Informace o fotografii"
+
+msgid "Theme: System"
+msgstr "Motiv: Systémový"
+
+msgid "Theme: Light"
+msgstr "Motiv: Světlý"
+
+msgid "Theme: Dark"
+msgstr "Motiv: Tmavý"
+
+msgid "Theme: Live"
+msgstr "Motiv: Živý"

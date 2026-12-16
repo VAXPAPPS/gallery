@@ -2,6 +2,7 @@
 /// @brief Implementation of GalleryCubit and GalleryState filtering helpers.
 
 #include "state/gallery_cubit.hpp"
+#include "core/i18n.hpp"
 #include "services/storage_service.hpp"
 
 #include <algorithm>
@@ -75,14 +76,14 @@ GalleryState GalleryCubit::createInitialState() {
     GalleryState s;
     s.selected_album = "All Photos";
     s.is_scanning    = true;
-    s.status_message = "Scanning photo library...";
+    s.status_message = i18n::tr("Scanning photo library...");
     return s;
 }
 
 void GalleryCubit::rescanLibrary() {
     auto s = state();
     s.is_scanning    = true;
-    s.status_message = "Scanning photo library...";
+    s.status_message = i18n::tr("Scanning photo library...");
     s.scan_version++;
     emit(s);
     startAsyncScan();
@@ -102,7 +103,7 @@ void GalleryCubit::addPaths(const std::vector<std::string>& paths, bool open_fir
         }
     }
     s.is_scanning    = true;
-    s.status_message = "Importing photos...";
+    s.status_message = i18n::tr("Importing photos...");
     s.scan_version++;
     emit(s);
     startAsyncScan(std::move(open_target));
@@ -159,7 +160,7 @@ void GalleryCubit::drainPendingUpdates() {
     if (got_scan) {
         s.photos         = std::move(scanned);
         s.is_scanning    = false;
-        s.status_message = std::to_string(s.photos.size()) + " photos ready";
+        s.status_message = i18n::tr("{count} photos ready", {{"count", std::to_string(s.photos.size())}});
         s.scan_version++;
         if (!open_target.empty()) {
             s.selected_album = "All Photos";
@@ -399,7 +400,7 @@ void GalleryCubit::deletePhotoByPath(const std::string& path) {
             s.active_viewer_index = static_cast<int>(idxs.size()) - 1;
         }
     }
-    s.status_message = "Photo removed";
+    s.status_message = i18n::tr("Photo removed");
     emit(s);
 }
 

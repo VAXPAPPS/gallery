@@ -2,6 +2,7 @@
 /// @brief Asynchronous native OS image & folder picker via org.freedesktop.portal.FileChooser.
 
 #include "services/native_file_dialog.hpp"
+#include "core/i18n.hpp"
 
 #include <atomic>
 #include <cstdio>
@@ -97,10 +98,12 @@ void appendImageFilters(DBusMessageIter* dict) {
     dbus_message_iter_append_basic(&entry, DBUS_TYPE_STRING, &key);
     dbus_message_iter_open_container(&entry, DBUS_TYPE_VARIANT, "a(sa(us))", &var);
     dbus_message_iter_open_container(&var, DBUS_TYPE_ARRAY, "(sa(us))", &arr);
-    appendFilterSpec(&arr, "Images", {
+    const std::string images_label = i18n::tr("Images");
+    const std::string all_files_label = i18n::tr("All Files");
+    appendFilterSpec(&arr, images_label.c_str(), {
         "*.png", "*.PNG", "*.jpg", "*.JPG", "*.jpeg", "*.JPEG", "*.webp", "*.bmp", "*.gif"
     });
-    appendFilterSpec(&arr, "All Files", {"*"});
+    appendFilterSpec(&arr, all_files_label.c_str(), {"*"});
     dbus_message_iter_close_container(&var, &arr);
     dbus_message_iter_close_container(&entry, &var);
     dbus_message_iter_close_container(dict, &entry);
@@ -154,7 +157,8 @@ bool tryXdgPortalOpen(bool directory_mode, std::vector<std::string>& out_paths) 
     }
 
     const char* parent_win = "";
-    const char* title = directory_mode ? "Add Photo Folder" : "Open Photos";
+    const std::string title_str = directory_mode ? i18n::tr("Add Photo Folder") : i18n::tr("Open Photos");
+    const char* title = title_str.c_str();
     DBusMessageIter args, opts;
     dbus_message_iter_init_append(msg, &args);
     dbus_message_iter_append_basic(&args, DBUS_TYPE_STRING, &parent_win);

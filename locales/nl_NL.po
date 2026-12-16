@@ -1,0 +1,199 @@
+# VAXP Gallery — Dutch Translation (nl_NL)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galerij"
+
+msgid "Grid"
+msgstr "Raster"
+
+msgid "Add Folder"
+msgstr "Map toevoegen"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBUMS"
+
+msgid "All Photos"
+msgstr "Alle foto's"
+
+msgid "Favorites"
+msgstr "Favorieten"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Fotobibliotheek scannen..."
+
+msgid "Importing photos..."
+msgstr "Foto's importeren..."
+
+msgid "{count} photos ready"
+msgstr "{count} foto's gereed"
+
+msgid "Photo removed"
+msgstr "Foto verwijderd"
+
+msgid "Loading full-resolution image..."
+msgstr "Afbeelding in volledige resolutie laden..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Typ om foto's te filteren op naam of map..."
+
+msgid "{count} items"
+msgstr "{count} items"
+
+msgid "Scanning Photo Library..."
+msgstr "Fotobibliotheek scannen..."
+
+msgid "No Photos Found"
+msgstr "Geen foto's gevonden"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Klik hierboven op Map toevoegen om afbeeldingen uit een map te bekijken."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Uitzoomen"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Zoom en rotatie herstellen (0)"
+
+msgid "Zoom In"
+msgstr "Inzoomen"
+
+msgid "Rotate 90° (R)"
+msgstr "90° draaien (R)"
+
+msgid "Flip Horizontal"
+msgstr "Horizontaal spiegelen"
+
+msgid "Toggle Favorite (F)"
+msgstr "Favoriet aan/uit (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Diavoorstelling (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Fotodetails (I)"
+
+msgid "Delete Photo"
+msgstr "Foto verwijderen"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Foto's zoeken (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Kleinere miniaturen"
+
+msgid "Larger Thumbnails"
+msgstr "Grotere miniaturen"
+
+msgid "Start Slideshow (F5)"
+msgstr "Diavoorstelling starten (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Bibliotheek opnieuw scannen (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Fotomap importeren (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Deze foto definitief verwijderen?"
+
+msgid "Delete"
+msgstr "Verwijderen"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "FOTODETAILS"
+
+msgid "Unknown"
+msgstr "Onbekend"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Dimensions"
+msgstr "Afmetingen"
+
+msgid "Format"
+msgstr "Formaat"
+
+msgid "Size"
+msgstr "Grootte"
+
+msgid "Modified"
+msgstr "Gewijzigd"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Path"
+msgstr "Pad"
+
+# File Dialogs
+msgid "Images"
+msgstr "Afbeeldingen"
+
+msgid "All Files"
+msgstr "Alle bestanden"
+
+msgid "Add Photo Folder"
+msgstr "Fotomap toevoegen"
+
+msgid "Open Photos"
+msgstr "Foto's openen"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Bestand"
+
+msgid "_Open Photos..."
+msgstr "Foto's _openen..."
+
+msgid "Add _Folder..."
+msgstr "_Map toevoegen..."
+
+msgid "_Refresh Library"
+msgstr "Bibliotheek _vernieuwen"
+
+msgid "_Quit"
+msgstr "_Afsluiten"
+
+# Global Menu — View
+msgid "_View"
+msgstr "Bee_ld"
+
+msgid "Show _Sidebar"
+msgstr "_Zijbalk tonen"
+
+msgid "_Slideshow"
+msgstr "_Diavoorstelling"
+
+msgid "Photo _Info"
+msgstr "Foto-_info"
+
+msgid "Theme: System"
+msgstr "Thema: Systeem"
+
+msgid "Theme: Light"
+msgstr "Thema: Licht"
+
+msgid "Theme: Dark"
+msgstr "Thema: Donker"
+
+msgid "Theme: Live"
+msgstr "Thema: Live"

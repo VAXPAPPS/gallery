@@ -1,0 +1,199 @@
+# VAXP Gallery — Turkish Translation (tr_TR)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galeri"
+
+msgid "Grid"
+msgstr "Izgara"
+
+msgid "Add Folder"
+msgstr "Klasör Ekle"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBÜMLER"
+
+msgid "All Photos"
+msgstr "Tüm Fotoğraflar"
+
+msgid "Favorites"
+msgstr "Favoriler"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Fotoğraf kitaplığı taranıyor..."
+
+msgid "Importing photos..."
+msgstr "Fotoğraflar içe aktarılıyor..."
+
+msgid "{count} photos ready"
+msgstr "{count} fotoğraf hazır"
+
+msgid "Photo removed"
+msgstr "Fotoğraf kaldırıldı"
+
+msgid "Loading full-resolution image..."
+msgstr "Tam çözünürlüklü görüntü yükleniyor..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Fotoğrafları ada veya klasöre göre filtrelemek için yazın..."
+
+msgid "{count} items"
+msgstr "{count} öğe"
+
+msgid "Scanning Photo Library..."
+msgstr "Fotoğraf Kitaplığı Taranıyor..."
+
+msgid "No Photos Found"
+msgstr "Fotoğraf Bulunamadı"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Herhangi bir dizindeki görsellere göz atmak için yukarıdaki Klasör Ekle düğmesine tıklayın."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Uzaklaştır"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Yakınlaştırmayı ve Döndürmeyi Sıfırla (0)"
+
+msgid "Zoom In"
+msgstr "Yakınlaştır"
+
+msgid "Rotate 90° (R)"
+msgstr "90° Döndür (R)"
+
+msgid "Flip Horizontal"
+msgstr "Yatay Çevir"
+
+msgid "Toggle Favorite (F)"
+msgstr "Favorilere Ekle/Kaldır (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Slayt Gösterisi (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Fotoğraf Ayrıntıları (I)"
+
+msgid "Delete Photo"
+msgstr "Fotoğrafı Sil"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Fotoğraf Ara (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Daha Küçük Küçük Resimler"
+
+msgid "Larger Thumbnails"
+msgstr "Daha Büyük Küçük Resimler"
+
+msgid "Start Slideshow (F5)"
+msgstr "Slayt Gösterisini Başlat (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Kitaplığı Yeniden Tara (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Fotoğraf Klasörünü İçe Aktar (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Bu fotoğraf kalıcı olarak silinsin mi?"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Cancel"
+msgstr "İptal"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "FOTOĞRAF AYRINTILARI"
+
+msgid "Unknown"
+msgstr "Bilinmiyor"
+
+msgid "Title"
+msgstr "Başlık"
+
+msgid "Dimensions"
+msgstr "Boyutlar"
+
+msgid "Format"
+msgstr "Biçim"
+
+msgid "Size"
+msgstr "Boyut"
+
+msgid "Modified"
+msgstr "Değiştirilme"
+
+msgid "Album"
+msgstr "Albüm"
+
+msgid "Path"
+msgstr "Yol"
+
+# File Dialogs
+msgid "Images"
+msgstr "Görseller"
+
+msgid "All Files"
+msgstr "Tüm Dosyalar"
+
+msgid "Add Photo Folder"
+msgstr "Fotoğraf Klasörü Ekle"
+
+msgid "Open Photos"
+msgstr "Fotoğrafları Aç"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Dosya"
+
+msgid "_Open Photos..."
+msgstr "_Fotoğrafları Aç..."
+
+msgid "Add _Folder..."
+msgstr "_Klasör Ekle..."
+
+msgid "_Refresh Library"
+msgstr "_Kitaplığı Yenile"
+
+msgid "_Quit"
+msgstr "_Çıkış"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Görünüm"
+
+msgid "Show _Sidebar"
+msgstr "_Kenar Çubuğunu Göster"
+
+msgid "_Slideshow"
+msgstr "_Slayt Gösterisi"
+
+msgid "Photo _Info"
+msgstr "Fotoğraf _Bilgisi"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Açık"
+
+msgid "Theme: Dark"
+msgstr "Tema: Koyu"
+
+msgid "Theme: Live"
+msgstr "Tema: Canlı"

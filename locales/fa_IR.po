@@ -1,0 +1,199 @@
+# VAXP Gallery — Persian Translation (fa_IR)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "گالری"
+
+msgid "Grid"
+msgstr "شبکه"
+
+msgid "Add Folder"
+msgstr "افزودن پوشه"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "آلبوم‌ها"
+
+msgid "All Photos"
+msgstr "همه عکس‌ها"
+
+msgid "Favorites"
+msgstr "علاقه‌مندی‌ها"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "در حال پویش کتابخانه عکس‌ها..."
+
+msgid "Importing photos..."
+msgstr "در حال وارد کردن عکس‌ها..."
+
+msgid "{count} photos ready"
+msgstr "{count} عکس آماده است"
+
+msgid "Photo removed"
+msgstr "عکس حذف شد"
+
+msgid "Loading full-resolution image..."
+msgstr "در حال بارگذاری تصویر با وضوح کامل..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "برای فیلتر کردن عکس‌ها بر اساس نام یا پوشه تایپ کنید..."
+
+msgid "{count} items"
+msgstr "{count} مورد"
+
+msgid "Scanning Photo Library..."
+msgstr "در حال پویش کتابخانه عکس‌ها..."
+
+msgid "No Photos Found"
+msgstr "عکسی یافت نشد"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "برای مرور تصاویر از هر پوشه‌ای، روی افزودن پوشه در بالا کلیک کنید."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "کوچک‌نمایی"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "بازنشانی بزرگ‌نمایی و چرخش (0)"
+
+msgid "Zoom In"
+msgstr "بزرگ‌نمایی"
+
+msgid "Rotate 90° (R)"
+msgstr "چرخش 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "قرینه افقی"
+
+msgid "Toggle Favorite (F)"
+msgstr "تغییر وضعیت علاقه‌مندی (F)"
+
+msgid "Slideshow (Space)"
+msgstr "نمایش اسلاید (Space)"
+
+msgid "Photo Details (I)"
+msgstr "جزئیات عکس (I)"
+
+msgid "Delete Photo"
+msgstr "حذف عکس"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "جستجوی عکس‌ها (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "تصاویر بندانگشتی کوچک‌تر"
+
+msgid "Larger Thumbnails"
+msgstr "تصاویر بندانگشتی بزرگ‌تر"
+
+msgid "Start Slideshow (F5)"
+msgstr "شروع نمایش اسلاید (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "پویش مجدد کتابخانه (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "وارد کردن پوشه عکس (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "این عکس برای همیشه حذف شود؟"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Cancel"
+msgstr "لغو"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "جزئیات عکس"
+
+msgid "Unknown"
+msgstr "نامشخص"
+
+msgid "Title"
+msgstr "عنوان"
+
+msgid "Dimensions"
+msgstr "ابعاد"
+
+msgid "Format"
+msgstr "قالب"
+
+msgid "Size"
+msgstr "اندازه"
+
+msgid "Modified"
+msgstr "تاریخ تغییر"
+
+msgid "Album"
+msgstr "آلبوم"
+
+msgid "Path"
+msgstr "مسیر"
+
+# File Dialogs
+msgid "Images"
+msgstr "تصاویر"
+
+msgid "All Files"
+msgstr "همه فایل‌ها"
+
+msgid "Add Photo Folder"
+msgstr "افزودن پوشه عکس"
+
+msgid "Open Photos"
+msgstr "باز کردن عکس‌ها"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_فایل"
+
+msgid "_Open Photos..."
+msgstr "_باز کردن عکس‌ها..."
+
+msgid "Add _Folder..."
+msgstr "افزودن _پوشه..."
+
+msgid "_Refresh Library"
+msgstr "_تازه‌سازی کتابخانه"
+
+msgid "_Quit"
+msgstr "_خروج"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_نمایش"
+
+msgid "Show _Sidebar"
+msgstr "نمایش _نوار کناری"
+
+msgid "_Slideshow"
+msgstr "نمایش _اسلاید"
+
+msgid "Photo _Info"
+msgstr "_اطلاعات عکس"
+
+msgid "Theme: System"
+msgstr "پوسته: سیستم"
+
+msgid "Theme: Light"
+msgstr "پوسته: روشن"
+
+msgid "Theme: Dark"
+msgstr "پوسته: تیره"
+
+msgid "Theme: Live"
+msgstr "پوسته: زنده"

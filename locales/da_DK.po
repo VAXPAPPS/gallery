@@ -1,0 +1,199 @@
+# VAXP Gallery — Danish Translation (da_DK)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galleri"
+
+msgid "Grid"
+msgstr "Gitter"
+
+msgid "Add Folder"
+msgstr "Tilføj mappe"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBUMMER"
+
+msgid "All Photos"
+msgstr "Alle fotos"
+
+msgid "Favorites"
+msgstr "Favoritter"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Scanner fotobibliotek..."
+
+msgid "Importing photos..."
+msgstr "Importerer fotos..."
+
+msgid "{count} photos ready"
+msgstr "{count} fotos klar"
+
+msgid "Photo removed"
+msgstr "Foto fjernet"
+
+msgid "Loading full-resolution image..."
+msgstr "Indlæser billede i fuld opløsning..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Skriv for at filtrere fotos efter navn eller mappe..."
+
+msgid "{count} items"
+msgstr "{count} elementer"
+
+msgid "Scanning Photo Library..."
+msgstr "Scanner fotobibliotek..."
+
+msgid "No Photos Found"
+msgstr "Ingen fotos fundet"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Klik på Tilføj mappe ovenfor for at gennemse billeder fra enhver mappe."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Zoom ud"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Nulstil zoom og rotation (0)"
+
+msgid "Zoom In"
+msgstr "Zoom ind"
+
+msgid "Rotate 90° (R)"
+msgstr "Roter 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Vend vandret"
+
+msgid "Toggle Favorite (F)"
+msgstr "Skift favorit (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Diasshow (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Fotodetaljer (I)"
+
+msgid "Delete Photo"
+msgstr "Slet foto"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Søg i fotos (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Mindre miniaturer"
+
+msgid "Larger Thumbnails"
+msgstr "Større miniaturer"
+
+msgid "Start Slideshow (F5)"
+msgstr "Start diasshow (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Genscan bibliotek (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Importer fotomappe (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Slet dette foto permanent?"
+
+msgid "Delete"
+msgstr "Slet"
+
+msgid "Cancel"
+msgstr "Annuller"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "FOTODETALJER"
+
+msgid "Unknown"
+msgstr "Ukendt"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Dimensions"
+msgstr "Dimensioner"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Size"
+msgstr "Størrelse"
+
+msgid "Modified"
+msgstr "Ændret"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Path"
+msgstr "Sti"
+
+# File Dialogs
+msgid "Images"
+msgstr "Billeder"
+
+msgid "All Files"
+msgstr "Alle filer"
+
+msgid "Add Photo Folder"
+msgstr "Tilføj fotomappe"
+
+msgid "Open Photos"
+msgstr "Åbn fotos"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Filer"
+
+msgid "_Open Photos..."
+msgstr "_Åbn fotos..."
+
+msgid "Add _Folder..."
+msgstr "Tilføj _mappe..."
+
+msgid "_Refresh Library"
+msgstr "_Opdater bibliotek"
+
+msgid "_Quit"
+msgstr "_Afslut"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Vis"
+
+msgid "Show _Sidebar"
+msgstr "Vis _sidebjælke"
+
+msgid "_Slideshow"
+msgstr "_Diasshow"
+
+msgid "Photo _Info"
+msgstr "Foto_info"
+
+msgid "Theme: System"
+msgstr "Tema: System"
+
+msgid "Theme: Light"
+msgstr "Tema: Lyst"
+
+msgid "Theme: Dark"
+msgstr "Tema: Mørkt"
+
+msgid "Theme: Live"
+msgstr "Tema: Live"

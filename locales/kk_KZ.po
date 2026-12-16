@@ -1,0 +1,199 @@
+# VAXP Gallery — Kazakh Translation (kk_KZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: kk_KZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Галерея"
+
+msgid "Grid"
+msgstr "Тор"
+
+msgid "Add Folder"
+msgstr "Қалта қосу"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "АЛЬБОМДАР"
+
+msgid "All Photos"
+msgstr "Барлық фотосуреттер"
+
+msgid "Favorites"
+msgstr "Таңдаулылар"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Фотосуреттер кітапханасы сканерленуде..."
+
+msgid "Importing photos..."
+msgstr "Фотосуреттер импортталуда..."
+
+msgid "{count} photos ready"
+msgstr "{count} фотосурет дайын"
+
+msgid "Photo removed"
+msgstr "Фотосурет жойылды"
+
+msgid "Loading full-resolution image..."
+msgstr "Толық ажыратымдылықтағы сурет жүктелуде..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Атауы немесе қалтасы бойынша сүзу үшін теріңіз..."
+
+msgid "{count} items"
+msgstr "{count} элемент"
+
+msgid "Scanning Photo Library..."
+msgstr "Фотосуреттер кітапханасы сканерленуде..."
+
+msgid "No Photos Found"
+msgstr "Фотосуреттер табылмады"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Кез келген каталогтан суреттерді шолу үшін жоғарыдағы «Қалта қосу» түймесін басыңыз."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Кішірейту"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Масштаб пен бұруды қалпына келтіру (0)"
+
+msgid "Zoom In"
+msgstr "Үлкейту"
+
+msgid "Rotate 90° (R)"
+msgstr "90° бұру (R)"
+
+msgid "Flip Horizontal"
+msgstr "Көлденең аудару"
+
+msgid "Toggle Favorite (F)"
+msgstr "Таңдаулыға қосу/алу (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Слайд-шоу (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Фотосурет мәліметтері (I)"
+
+msgid "Delete Photo"
+msgstr "Фотосуретті жою"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Фотосуреттерді іздеу (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Кішірек нобайлар"
+
+msgid "Larger Thumbnails"
+msgstr "Үлкенірек нобайлар"
+
+msgid "Start Slideshow (F5)"
+msgstr "Слайд-шоуды бастау (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Кітапхананы қайта сканерлеу (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Фотосурет қалтасын импорттау (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Осы фотосуретті біржола жою керек пе?"
+
+msgid "Delete"
+msgstr "Жою"
+
+msgid "Cancel"
+msgstr "Болдырмау"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "ФОТОСУРЕТ МӘЛІМЕТТЕРІ"
+
+msgid "Unknown"
+msgstr "Белгісіз"
+
+msgid "Title"
+msgstr "Атауы"
+
+msgid "Dimensions"
+msgstr "Өлшемдері"
+
+msgid "Format"
+msgstr "Пішімі"
+
+msgid "Size"
+msgstr "Көлемі"
+
+msgid "Modified"
+msgstr "Өзгертілген"
+
+msgid "Album"
+msgstr "Альбом"
+
+msgid "Path"
+msgstr "Жолы"
+
+# File Dialogs
+msgid "Images"
+msgstr "Суреттер"
+
+msgid "All Files"
+msgstr "Барлық файлдар"
+
+msgid "Add Photo Folder"
+msgstr "Фотосурет қалтасын қосу"
+
+msgid "Open Photos"
+msgstr "Фотосуреттерді ашу"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Файл"
+
+msgid "_Open Photos..."
+msgstr "Фотосуреттерді _ашу..."
+
+msgid "Add _Folder..."
+msgstr "_Қалта қосу..."
+
+msgid "_Refresh Library"
+msgstr "Кітапхананы _жаңарту"
+
+msgid "_Quit"
+msgstr "_Шығу"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Көрініс"
+
+msgid "Show _Sidebar"
+msgstr "_Бүйір тақтасын көрсету"
+
+msgid "_Slideshow"
+msgstr "_Слайд-шоу"
+
+msgid "Photo _Info"
+msgstr "Фотосурет _ақпараты"
+
+msgid "Theme: System"
+msgstr "Тақырып: Жүйе"
+
+msgid "Theme: Light"
+msgstr "Тақырып: Жарық"
+
+msgid "Theme: Dark"
+msgstr "Тақырып: Қараңғы"
+
+msgid "Theme: Live"
+msgstr "Тақырып: Жанды"

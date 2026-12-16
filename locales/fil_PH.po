@@ -1,0 +1,199 @@
+# VAXP Gallery — Filipino Translation (fil_PH)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: fil_PH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galerya"
+
+msgid "Grid"
+msgstr "Grid"
+
+msgid "Add Folder"
+msgstr "Magdagdag ng Folder"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "MGA ALBUM"
+
+msgid "All Photos"
+msgstr "Lahat ng Larawan"
+
+msgid "Favorites"
+msgstr "Mga Paborito"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Ini-scan ang library ng larawan..."
+
+msgid "Importing photos..."
+msgstr "Ini-import ang mga larawan..."
+
+msgid "{count} photos ready"
+msgstr "{count} larawan ang handa"
+
+msgid "Photo removed"
+msgstr "Inalis ang larawan"
+
+msgid "Loading full-resolution image..."
+msgstr "Nilo-load ang larawan sa buong resolusyon..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Mag-type upang i-filter ang mga larawan ayon sa pangalan o folder..."
+
+msgid "{count} items"
+msgstr "{count} item"
+
+msgid "Scanning Photo Library..."
+msgstr "Ini-scan ang Library ng Larawan..."
+
+msgid "No Photos Found"
+msgstr "Walang Nahanap na Larawan"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "I-click ang Magdagdag ng Folder sa itaas upang mag-browse ng mga larawan mula sa anumang direktoryo."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "I-zoom Out"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "I-reset ang Zoom at Pag-ikot (0)"
+
+msgid "Zoom In"
+msgstr "I-zoom In"
+
+msgid "Rotate 90° (R)"
+msgstr "Iikot nang 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Baliktarin nang Pahalang"
+
+msgid "Toggle Favorite (F)"
+msgstr "I-toggle ang Paborito (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Slideshow (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Mga Detalye ng Larawan (I)"
+
+msgid "Delete Photo"
+msgstr "Tanggalin ang Larawan"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Maghanap ng mga Larawan (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Mas Maliit na Thumbnail"
+
+msgid "Larger Thumbnails"
+msgstr "Mas Malaking Thumbnail"
+
+msgid "Start Slideshow (F5)"
+msgstr "Simulan ang Slideshow (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "I-scan Muli ang Library (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Mag-import ng Folder ng Larawan (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Permanenteng tanggalin ang larawang ito?"
+
+msgid "Delete"
+msgstr "Tanggalin"
+
+msgid "Cancel"
+msgstr "Kanselahin"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "MGA DETALYE NG LARAWAN"
+
+msgid "Unknown"
+msgstr "Hindi alam"
+
+msgid "Title"
+msgstr "Pamagat"
+
+msgid "Dimensions"
+msgstr "Mga Sukat"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Size"
+msgstr "Laki"
+
+msgid "Modified"
+msgstr "Binago"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Path"
+msgstr "Landas"
+
+# File Dialogs
+msgid "Images"
+msgstr "Mga Larawan"
+
+msgid "All Files"
+msgstr "Lahat ng File"
+
+msgid "Add Photo Folder"
+msgstr "Magdagdag ng Folder ng Larawan"
+
+msgid "Open Photos"
+msgstr "Buksan ang mga Larawan"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_File"
+
+msgid "_Open Photos..."
+msgstr "_Buksan ang mga Larawan..."
+
+msgid "Add _Folder..."
+msgstr "Magdagdag ng _Folder..."
+
+msgid "_Refresh Library"
+msgstr "_I-refresh ang Library"
+
+msgid "_Quit"
+msgstr "_Umalis"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Tingnan"
+
+msgid "Show _Sidebar"
+msgstr "Ipakita ang _Sidebar"
+
+msgid "_Slideshow"
+msgstr "_Slideshow"
+
+msgid "Photo _Info"
+msgstr "_Impormasyon ng Larawan"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Maliwanag"
+
+msgid "Theme: Dark"
+msgstr "Tema: Madilim"
+
+msgid "Theme: Live"
+msgstr "Tema: Live"

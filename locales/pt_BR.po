@@ -1,0 +1,199 @@
+# VAXP Gallery — Portuguese (Brazil) Translation (pt_BR)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galeria"
+
+msgid "Grid"
+msgstr "Grade"
+
+msgid "Add Folder"
+msgstr "Adicionar pasta"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ÁLBUNS"
+
+msgid "All Photos"
+msgstr "Todas as fotos"
+
+msgid "Favorites"
+msgstr "Favoritas"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Verificando biblioteca de fotos..."
+
+msgid "Importing photos..."
+msgstr "Importando fotos..."
+
+msgid "{count} photos ready"
+msgstr "{count} fotos prontas"
+
+msgid "Photo removed"
+msgstr "Foto removida"
+
+msgid "Loading full-resolution image..."
+msgstr "Carregando imagem em resolução total..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Digite para filtrar fotos por nome ou pasta..."
+
+msgid "{count} items"
+msgstr "{count} itens"
+
+msgid "Scanning Photo Library..."
+msgstr "Verificando biblioteca de fotos..."
+
+msgid "No Photos Found"
+msgstr "Nenhuma foto encontrada"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Clique em Adicionar pasta acima para navegar por imagens de qualquer diretório."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Diminuir zoom"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Redefinir zoom e rotação (0)"
+
+msgid "Zoom In"
+msgstr "Aumentar zoom"
+
+msgid "Rotate 90° (R)"
+msgstr "Girar 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Inverter horizontalmente"
+
+msgid "Toggle Favorite (F)"
+msgstr "Alternar favorita (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Apresentação de slides (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Detalhes da foto (I)"
+
+msgid "Delete Photo"
+msgstr "Excluir foto"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Pesquisar fotos (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Miniaturas menores"
+
+msgid "Larger Thumbnails"
+msgstr "Miniaturas maiores"
+
+msgid "Start Slideshow (F5)"
+msgstr "Iniciar apresentação de slides (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Reexaminar biblioteca (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Importar pasta de fotos (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Excluir esta foto permanentemente?"
+
+msgid "Delete"
+msgstr "Excluir"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "DETALHES DA FOTO"
+
+msgid "Unknown"
+msgstr "Desconhecido"
+
+msgid "Title"
+msgstr "Título"
+
+msgid "Dimensions"
+msgstr "Dimensões"
+
+msgid "Format"
+msgstr "Formato"
+
+msgid "Size"
+msgstr "Tamanho"
+
+msgid "Modified"
+msgstr "Modificado"
+
+msgid "Album"
+msgstr "Álbum"
+
+msgid "Path"
+msgstr "Caminho"
+
+# File Dialogs
+msgid "Images"
+msgstr "Imagens"
+
+msgid "All Files"
+msgstr "Todos os arquivos"
+
+msgid "Add Photo Folder"
+msgstr "Adicionar pasta de fotos"
+
+msgid "Open Photos"
+msgstr "Abrir fotos"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Arquivo"
+
+msgid "_Open Photos..."
+msgstr "_Abrir fotos..."
+
+msgid "Add _Folder..."
+msgstr "Adicionar _pasta..."
+
+msgid "_Refresh Library"
+msgstr "A_tualizar biblioteca"
+
+msgid "_Quit"
+msgstr "_Sair"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Exibir"
+
+msgid "Show _Sidebar"
+msgstr "Mostrar _barra lateral"
+
+msgid "_Slideshow"
+msgstr "Apresentação de _slides"
+
+msgid "Photo _Info"
+msgstr "_Informações da foto"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Claro"
+
+msgid "Theme: Dark"
+msgstr "Tema: Escuro"
+
+msgid "Theme: Live"
+msgstr "Tema: Dinâmico"

@@ -1,0 +1,199 @@
+# VAXP Gallery — Finnish Translation (fi_FI)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: fi_FI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "Galleria"
+
+msgid "Grid"
+msgstr "Ruudukko"
+
+msgid "Add Folder"
+msgstr "Lisää kansio"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ALBUMIT"
+
+msgid "All Photos"
+msgstr "Kaikki kuvat"
+
+msgid "Favorites"
+msgstr "Suosikit"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "Skannataan kuvakirjastoa..."
+
+msgid "Importing photos..."
+msgstr "Tuodaan kuvia..."
+
+msgid "{count} photos ready"
+msgstr "{count} kuvaa valmiina"
+
+msgid "Photo removed"
+msgstr "Kuva poistettu"
+
+msgid "Loading full-resolution image..."
+msgstr "Ladataan täyden tarkkuuden kuvaa..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "Suodata kuvia kirjoittamalla nimi tai kansio..."
+
+msgid "{count} items"
+msgstr "{count} kohdetta"
+
+msgid "Scanning Photo Library..."
+msgstr "Skannataan kuvakirjastoa..."
+
+msgid "No Photos Found"
+msgstr "Kuvia ei löytynyt"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "Napsauta yllä Lisää kansio selataksesi kuvia mistä tahansa hakemistosta."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "Loitonna"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "Palauta zoomaus ja kierto (0)"
+
+msgid "Zoom In"
+msgstr "Lähennä"
+
+msgid "Rotate 90° (R)"
+msgstr "Kierrä 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "Käännä vaakasuunnassa"
+
+msgid "Toggle Favorite (F)"
+msgstr "Vaihda suosikki (F)"
+
+msgid "Slideshow (Space)"
+msgstr "Diaesitys (Space)"
+
+msgid "Photo Details (I)"
+msgstr "Kuvan tiedot (I)"
+
+msgid "Delete Photo"
+msgstr "Poista kuva"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "Etsi kuvia (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "Pienemmät pikkukuvat"
+
+msgid "Larger Thumbnails"
+msgstr "Suuremmat pikkukuvat"
+
+msgid "Start Slideshow (F5)"
+msgstr "Käynnistä diaesitys (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "Skannaa kirjasto uudelleen (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "Tuo kuvakansio (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "Poistetaanko tämä kuva pysyvästi?"
+
+msgid "Delete"
+msgstr "Poista"
+
+msgid "Cancel"
+msgstr "Peruuta"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "KUVAN TIEDOT"
+
+msgid "Unknown"
+msgstr "Tuntematon"
+
+msgid "Title"
+msgstr "Otsikko"
+
+msgid "Dimensions"
+msgstr "Mitat"
+
+msgid "Format"
+msgstr "Muoto"
+
+msgid "Size"
+msgstr "Koko"
+
+msgid "Modified"
+msgstr "Muokattu"
+
+msgid "Album"
+msgstr "Albumi"
+
+msgid "Path"
+msgstr "Polku"
+
+# File Dialogs
+msgid "Images"
+msgstr "Kuvat"
+
+msgid "All Files"
+msgstr "Kaikki tiedostot"
+
+msgid "Add Photo Folder"
+msgstr "Lisää kuvakansio"
+
+msgid "Open Photos"
+msgstr "Avaa kuvia"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Tiedosto"
+
+msgid "_Open Photos..."
+msgstr "_Avaa kuvia..."
+
+msgid "Add _Folder..."
+msgstr "Lisää _kansio..."
+
+msgid "_Refresh Library"
+msgstr "_Päivitä kirjasto"
+
+msgid "_Quit"
+msgstr "_Lopeta"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_Näytä"
+
+msgid "Show _Sidebar"
+msgstr "Näytä _sivupalkki"
+
+msgid "_Slideshow"
+msgstr "_Diaesitys"
+
+msgid "Photo _Info"
+msgstr "Kuvan t_iedot"
+
+msgid "Theme: System"
+msgstr "Teema: Järjestelmä"
+
+msgid "Theme: Light"
+msgstr "Teema: Vaalea"
+
+msgid "Theme: Dark"
+msgstr "Teema: Tumma"
+
+msgid "Theme: Live"
+msgstr "Teema: Live"

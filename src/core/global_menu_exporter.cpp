@@ -2,6 +2,7 @@
 /// @brief Sovereign D-Bus Global Menu exporter for VAXP Gallery.
 
 #include "core/global_menu_exporter.hpp"
+#include "core/i18n.hpp"
 
 #include <chrono>
 #include <cstring>
@@ -92,27 +93,27 @@ MenuItem buildTree(const GlobalMenuState& st) {
 
     MenuItem file_m;
     file_m.id = ID_FILE;
-    file_m.label = "_File";
+    file_m.label = i18n::tr("_File");
     file_m.children = {
-        MenuItem{ID_FILE_OPEN,    "_Open Photos...",  true, false, "", -1, {"Control", "o"}, {}},
-        MenuItem{ID_FILE_FOLDER,  "Add _Folder...",   true, false, "", -1, {"Control", "Shift", "o"}, {}},
-        MenuItem{ID_FILE_REFRESH, "_Refresh Library", true, false, "", -1, {"Control", "r"}, {}},
+        MenuItem{ID_FILE_OPEN,    i18n::tr("_Open Photos..."),  true, false, "", -1, {"Control", "o"}, {}},
+        MenuItem{ID_FILE_FOLDER,  i18n::tr("Add _Folder..."),   true, false, "", -1, {"Control", "Shift", "o"}, {}},
+        MenuItem{ID_FILE_REFRESH, i18n::tr("_Refresh Library"), true, false, "", -1, {"Control", "r"}, {}},
         MenuItem{ID_FILE_SEP, "", true, true, "", -1, {}, {}},
-        MenuItem{ID_FILE_QUIT,    "_Quit",            true, false, "", -1, {"Control", "q"}, {}},
+        MenuItem{ID_FILE_QUIT,    i18n::tr("_Quit"),            true, false, "", -1, {"Control", "q"}, {}},
     };
 
     MenuItem view_m;
     view_m.id = ID_VIEW;
-    view_m.label = "_View";
+    view_m.label = i18n::tr("_View");
     view_m.children = {
-        MenuItem{ID_VIEW_SIDEBAR,   "Show _Sidebar",  true, false, "checkmark", st.show_sidebar ? 1 : 0, {"Control", "b"}, {}},
-        MenuItem{ID_VIEW_SLIDESHOW, "_Slideshow",     true, false, "checkmark", st.slideshow ? 1 : 0, {"F5"}, {}},
-        MenuItem{ID_VIEW_INFO,      "Photo _Info",    true, false, "checkmark", st.show_info ? 1 : 0, {"i"}, {}},
+        MenuItem{ID_VIEW_SIDEBAR,   i18n::tr("Show _Sidebar"),  true, false, "checkmark", st.show_sidebar ? 1 : 0, {"Control", "b"}, {}},
+        MenuItem{ID_VIEW_SLIDESHOW, i18n::tr("_Slideshow"),     true, false, "checkmark", st.slideshow ? 1 : 0, {"F5"}, {}},
+        MenuItem{ID_VIEW_INFO,      i18n::tr("Photo _Info"),    true, false, "checkmark", st.show_info ? 1 : 0, {"i"}, {}},
         MenuItem{ID_VIEW_SEP, "", true, true, "", -1, {}, {}},
-        MenuItem{ID_THEME_SYS,   "Theme: System", true, false, "radio", st.theme_mode == 0 ? 1 : 0, {}, {}},
-        MenuItem{ID_THEME_LIGHT, "Theme: Light",  true, false, "radio", st.theme_mode == 1 ? 1 : 0, {}, {}},
-        MenuItem{ID_THEME_DARK,  "Theme: Dark",   true, false, "radio", st.theme_mode == 2 ? 1 : 0, {}, {}},
-        MenuItem{ID_THEME_LIVE,  "Theme: Live",   true, false, "radio", st.theme_mode == 3 ? 1 : 0, {}, {}},
+        MenuItem{ID_THEME_SYS,   i18n::tr("Theme: System"), true, false, "radio", st.theme_mode == 0 ? 1 : 0, {}, {}},
+        MenuItem{ID_THEME_LIGHT, i18n::tr("Theme: Light"),  true, false, "radio", st.theme_mode == 1 ? 1 : 0, {}, {}},
+        MenuItem{ID_THEME_DARK,  i18n::tr("Theme: Dark"),   true, false, "radio", st.theme_mode == 2 ? 1 : 0, {}, {}},
+        MenuItem{ID_THEME_LIVE,  i18n::tr("Theme: Live"),   true, false, "radio", st.theme_mode == 3 ? 1 : 0, {}, {}},
     };
 
     root.children = {std::move(file_m), std::move(view_m)};

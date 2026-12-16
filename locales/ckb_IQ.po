@@ -1,0 +1,199 @@
+# VAXP Gallery — Central Kurdish Translation (ckb_IQ)
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery 0.1.0\n"
+"Language: ckb_IQ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Gallery"
+msgstr "پێشانگا"
+
+msgid "Grid"
+msgstr "تۆڕ"
+
+msgid "Add Folder"
+msgstr "بوخچە زیاد بکە"
+
+# Albums & Sidebar
+msgid "ALBUMS"
+msgstr "ئەلبوومەکان"
+
+msgid "All Photos"
+msgstr "هەموو وێنەکان"
+
+msgid "Favorites"
+msgstr "دڵخوازەکان"
+
+# Status Messages
+msgid "Scanning photo library..."
+msgstr "گەڕان لە پەڕگەخانەی وێنەکاندا..."
+
+msgid "Importing photos..."
+msgstr "هاوردەکردنی وێنەکان..."
+
+msgid "{count} photos ready"
+msgstr "{count} وێنە ئامادەیە"
+
+msgid "Photo removed"
+msgstr "وێنەکە سڕایەوە"
+
+msgid "Loading full-resolution image..."
+msgstr "بارکردنی وێنە بە وردیی تەواو..."
+
+# Search & Empty State
+msgid "Type to filter photos by name or folder..."
+msgstr "بنووسە بۆ پاڵاوتنی وێنەکان بەپێی ناو یان بوخچە..."
+
+msgid "{count} items"
+msgstr "{count} بڕگە"
+
+msgid "Scanning Photo Library..."
+msgstr "گەڕان لە پەڕگەخانەی وێنەکاندا..."
+
+msgid "No Photos Found"
+msgstr "هیچ وێنەیەک نەدۆزرایەوە"
+
+msgid "Click Add Folder above to browse images from any directory."
+msgstr "کرتە لە «بوخچە زیاد بکە» لە سەرەوە بکە بۆ گەڕان بەدوای وێنەکاندا لە هەر بوخچەیەک."
+
+# Toolbar Tooltips
+msgid "Zoom Out"
+msgstr "بچووککردنەوە"
+
+msgid "Reset Zoom & Rotation (0)"
+msgstr "ڕێکخستنەوەی گەورەکردن و سووڕانەوە (0)"
+
+msgid "Zoom In"
+msgstr "گەورەکردن"
+
+msgid "Rotate 90° (R)"
+msgstr "سووڕانەوە 90° (R)"
+
+msgid "Flip Horizontal"
+msgstr "هەڵگەڕاندنەوەی ئاسۆیی"
+
+msgid "Toggle Favorite (F)"
+msgstr "گۆڕینی دڵخواز (F)"
+
+msgid "Slideshow (Space)"
+msgstr "پێشاندانی سلاید (Space)"
+
+msgid "Photo Details (I)"
+msgstr "وردەکارییەکانی وێنە (I)"
+
+msgid "Delete Photo"
+msgstr "سڕینەوەی وێنە"
+
+msgid "Search Photos (Ctrl+F)"
+msgstr "گەڕان بۆ وێنەکان (Ctrl+F)"
+
+msgid "Smaller Thumbnails"
+msgstr "وێنۆچکەی بچووکتر"
+
+msgid "Larger Thumbnails"
+msgstr "وێنۆچکەی گەورەتر"
+
+msgid "Start Slideshow (F5)"
+msgstr "دەستپێکردنی پێشاندانی سلاید (F5)"
+
+msgid "Rescan Library (Ctrl+R)"
+msgstr "پشکنینەوەی پەڕگەخانە (Ctrl+R)"
+
+msgid "Import Photo Folder (Ctrl+Shift+O)"
+msgstr "هاوردەکردنی بوخچەی وێنە (Ctrl+Shift+O)"
+
+# Delete Confirmation
+msgid "Delete this photo permanently?"
+msgstr "ئایا ئەم وێنەیە بۆ هەمیشە بسڕدرێتەوە؟"
+
+msgid "Delete"
+msgstr "سڕینەوە"
+
+msgid "Cancel"
+msgstr "پاشگەزبوونەوە"
+
+# Photo Details Panel
+msgid "PHOTO DETAILS"
+msgstr "وردەکارییەکانی وێنە"
+
+msgid "Unknown"
+msgstr "نەزانراو"
+
+msgid "Title"
+msgstr "ناونیشان"
+
+msgid "Dimensions"
+msgstr "ڕەهەندەکان"
+
+msgid "Format"
+msgstr "شێواز"
+
+msgid "Size"
+msgstr "قەبارە"
+
+msgid "Modified"
+msgstr "دەستکاریکراو"
+
+msgid "Album"
+msgstr "ئەلبووم"
+
+msgid "Path"
+msgstr "ڕێڕەو"
+
+# File Dialogs
+msgid "Images"
+msgstr "وێنەکان"
+
+msgid "All Files"
+msgstr "هەموو پەڕگەکان"
+
+msgid "Add Photo Folder"
+msgstr "زیادکردنی بوخچەی وێنە"
+
+msgid "Open Photos"
+msgstr "کردنەوەی وێنەکان"
+
+# Global Menu — File
+msgid "_File"
+msgstr "_پەڕگە"
+
+msgid "_Open Photos..."
+msgstr "_کردنەوەی وێنەکان..."
+
+msgid "Add _Folder..."
+msgstr "زیادکردنی _بوخچە..."
+
+msgid "_Refresh Library"
+msgstr "_نوێکردنەوەی پەڕگەخانە"
+
+msgid "_Quit"
+msgstr "_دەرچوون"
+
+# Global Menu — View
+msgid "_View"
+msgstr "_بینین"
+
+msgid "Show _Sidebar"
+msgstr "پێشاندانی _شریتی لاوەکی"
+
+msgid "_Slideshow"
+msgstr "پێشاندانی _سلاید"
+
+msgid "Photo _Info"
+msgstr "_زانیاریی وێنە"
+
+msgid "Theme: System"
+msgstr "ڕووکار: سیستەم"
+
+msgid "Theme: Light"
+msgstr "ڕووکار: ڕووناک"
+
+msgid "Theme: Dark"
+msgstr "ڕووکار: تاریک"
+
+msgid "Theme: Live"
+msgstr "ڕووکار: زیندوو"
